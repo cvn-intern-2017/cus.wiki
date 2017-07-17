@@ -61,7 +61,7 @@ Note:
 
 - Source code of the project will be stored on github.com in the below repository.
 
-   https://github.com/orgs/cvn-intern-2017/cus
+   https://github.com/cvn-intern-2017/cus
 
 - You can freely to choose a programming language, 3rd party library and framework to develop this project. However the libraries, frameworks which are used that must be open source and freely be used for commercial product.
 
