@@ -1,12 +1,13 @@
-1.  Screen name or function
-   Figure 1: https://goo.gl/8P8SUh
-   Figure 2: https://goo.gl/xsm1B8
+# Specication Task Shortener
+##  1.  Screen name or function
+   - Figure 1: https://goo.gl/8P8SUh
+   - Figure 2: https://goo.gl/xsm1B8
 
-   1.1 Summary 
+   ### 1.1 Summary 
      - User can input link URL in form Figure 1.
      - Button can be submitted to appear figure 2.
 
-   1.2 Item descriptions
+   ### 1.2 Item descriptions
 
      - Item 1
        Input form
@@ -20,7 +21,7 @@
      - Item 4
        Button done
 
-   1.3 Operations
+   ### 1.3 Operations
      - When valid data is entered by user, When button is clicked Pop up will appear with Shortened URL.
 
      - When user click link Shorten URL, Users can access the original link.
