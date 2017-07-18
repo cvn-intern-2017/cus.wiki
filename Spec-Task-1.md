@@ -7,6 +7,7 @@
      - Button can be submitted to appear figure 2.
 
    1.2 Item descriptions
+
      - Item 1
        Input form
 
