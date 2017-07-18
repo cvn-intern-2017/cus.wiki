@@ -1,8 +1,9 @@
 1.  Screen name or function
-   (2 Figures Insert later)
+   Figure 1: https://goo.gl/8P8SUh
+   Figure 2: https://goo.gl/xsm1B8
 
    1.1 Summary 
-     - User can input link URL in form
+     - User can input link URL in form Figure 1.
      - Button can be submitted to appear figure 2.
 
    1.2 Item descriptions
@@ -13,6 +14,9 @@
        Button submit link URL
 
      - Item 3
+       URL Shortened 
+
+     - Item 4
        Button done
 
    1.3 Operations
