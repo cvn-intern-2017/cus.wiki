@@ -68,6 +68,7 @@ Error occurs when url does not exist.
 2.1.1 Design Database
 // hinh anh
 - "key_link": is primary key, not duplicate, consists of 6 characters, are generated randomly by [0,9],[a,z] and [A,Z].
+
 2.1.2 Source code design Database
 cus/cus.sql
 # 3. Restriction
