@@ -22,8 +22,6 @@ Warn validate input
 * Item 5: 
 URL Shortened 
 * Item 5: 
-"X"
-* Item 5: 
 Button done
 
 ### 1.4 Operations
@@ -43,8 +41,6 @@ Screen 2
 - When user click link Shorten URL, Users can access the original link.
 
 - When user point button "DONE", button will brighter.
-
-- when "X" is clicked, Pop up is closed, screen as Figure 1 appear.
 
 - When the user clicks out of the popup, popup is closed.
 
@@ -72,4 +68,4 @@ Error occurs when url does not exist.
 2.1.2 Source code design Database
 cus/cus.sql
 # 3. Restriction
-When a link is added two or more times, it is created with the "key_link" to consume the data.
+When a link is added two or more times, it is created with the new "key_link" to consume the data.
