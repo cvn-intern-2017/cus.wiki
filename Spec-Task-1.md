@@ -63,3 +63,9 @@ Not contain host name.
 Not contain space.
 ### 1.5 Error
 # Internal Specification
+### 1.1 Data
+1.1.1 Design Database
+// hinh anh
+- "key_link": is primary key, not duplicate, consists of 6 characters, are generated randomly by [0,9],[a,z] and [A,Z].
+1.1.2 Source code design Database
+cus/cus.sql
