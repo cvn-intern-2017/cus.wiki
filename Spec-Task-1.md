@@ -20,11 +20,11 @@ URL Shortened
 Button done
 
 ### 1.3 Operations
-- Valid data is entered by user, When button is clicked, Pop up will appear with Shortened URL.
+- Valid data is entered by user, When button is clicked, Pop up will appear with Shortened URL
 
-- When user click link Shorten URL, Users can access the original link.
+- When user click link Shorten URL, Users can access the original link
 
 - when Button done is clicked, Pop up is closed, screen as Figure 1 appear
 
 ### 1.4 Validates
-- Max of string length that user input into 'Item 1' is 256.
+- Max of string length that user input into 'Item 1': 256
