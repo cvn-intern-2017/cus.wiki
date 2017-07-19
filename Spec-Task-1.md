@@ -4,7 +4,7 @@
 * Figure 2: https://goo.gl/xsm1B8
 
 ### 1.1 Summary 
-User can input link URL in form Figure 1.
+User can input link URL in text input Figure 1.
 Button can be submitted to appear figure 2.
 
 ### 1.2 Item descriptions
