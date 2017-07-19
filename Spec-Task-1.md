@@ -1,4 +1,4 @@
-# Specication Task Shortener
+# Shortener Feature Specication 
 ## 1.  Screen name or function
 * Figure 1: https://goo.gl/8P8SUh
 * Figure 2: https://goo.gl/xsm1B8
@@ -6,10 +6,10 @@
 ### 1.1 Summary 
 User can input link URL in text input Figure 1.
 Button can be submitted to appear figure 2.
-
+![](http://imgur.com/sdwjvzz)
 ### 1.2 Item descriptions
 * Item 1: 
-Input form
+Text input
 * Item 2: 
 Button submit link URL
 * Item 3: 
