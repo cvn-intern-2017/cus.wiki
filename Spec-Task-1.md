@@ -6,7 +6,7 @@
 ### 1.1 Summary 
 User can input link URL in text input Figure 1.
 Button can be submitted to appear figure 2.
-![](http://i.imgur.com/sdwjvzz.png)
+![](https://lh6.googleusercontent.com/CBk3FgdkreqEh3b98X4frZ7Evn4lmLF82cfNbr-8ntw-XcRfFyDGW3FoJCjdMFu7mYo6XSX2m8lDgJo=w1724-h888)
 ### 1.2 Item descriptions
 * Item 1: 
 Text input
