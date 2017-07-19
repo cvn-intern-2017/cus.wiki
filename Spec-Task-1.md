@@ -1,4 +1,5 @@
 # Shortener Feature Specication 
+# Specification
 ## 1.  Screen name or function
 * Figure 1: https://goo.gl/8P8SUh
 * Figure 2: https://goo.gl/xsm1B8
@@ -13,18 +14,52 @@ Button can be submitted to appear figure 2.
 * Item 1: 
 Text input
 * Item 2: 
-Button submit link URL
+Guided text
 * Item 3: 
-URL Shortened 
+Button submit link URL
 * Item 4: 
+Warn validate input
+* Item 5: 
+URL Shortened 
+* Item 5: 
+"X"
+* Item 5: 
 Button done
 
 ### 1.3 Operations
-- Valid data is entered by user, When button is clicked, Pop up will appear with Shortened URL
+Screen 1
+- When user click input form, the line will change from gray to green.
 
-- When user click link Shorten URL, Users can access the original link
+- Text "Your origin URL" is hidden when user enter any characters into input form.
 
-- when Button done is clicked, Pop up is closed, screen as Figure 1 appear
+- When user point button, button will brighter.
+
+- Invalid characters are entered, Red warning text will appear in the middle of the screen.
+
+Screen 2
+
+- Valid characters is entered, When button is clicked, Pop up will appear and the screen will be covered with a gray mask.
+
+- When user click link Shorten URL, Users can access the original link.
+
+- When user point button "DONE", button will brighter.
+
+- when "X" is clicked, Pop up is closed, screen as Figure 1 appear.
+
+- When the user clicks out of the popup, popup is closed.
+
+- When user point button "DONE", button will brighter.
+
+- when Button "DONE" is clicked, Pop up is closed, screen as Figure 1 appear.
 
 ### 1.4 Validates
+
 - Max of string length that user input into 'Item 1': 256
+
+- The application warn in the case:
+
+The string entered only numbers.
+Not contain host name.
+Not contain space.
+### 1.5 Error
+# Internal Specification
