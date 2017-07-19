@@ -7,10 +7,10 @@
         => Field này sẽ lưu chuỗi "aBh4jo"
 
 * original_link: varchar(256) - link gốc, tối đa 256 kí tự
-* created_time: timestamp - lưu thời gian mổi khi thêm 1 record
+* created_time: timestamp - lưu thời gian mỗi khi thêm 1 record
 ## 2. access: for feature 2,3 (Data, Chart) 
 * **id**: int(11) - auto increament
 * **key_short_link**: char(6) - reference từ "url" table
 * browser: varchar(50) - lưu chuỗi nhận biết user click từ browser nào
-* created_time: timestamp - lưu thời gian mổi khi thêm 1 record
+* created_time: timestamp - lưu thời gian mỗi khi thêm 1 record
 
