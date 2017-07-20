@@ -11,9 +11,11 @@ Button can be submitted to appear figure 2.
 ## 1.3 Item descriptions
 * Item 1: text input
 * Item 2: placeholder text
+ - Display "Nhập link cần rút gọn" string
+ - When user begin to input, it hides
 * Item 3: button submit to shorten URL
-    - Submitted: display figure 2, include item 4,5,6,7,8,9 
-    - Error: [Error can be occurred](https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1#16-error)
+ - Submitted: display figure 2, include item 4,5,6,7,8,9 
+ - Error: [Error can be occurred](https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1#16-error)
 * Item 4: label for item 5,6,7,8
 * Item 5: display created time that 
 * Item 6: display original link user shorten URL by clicking 'item 2'
@@ -22,20 +24,22 @@ Button can be submitted to appear figure 2.
 * Item 9: click on this item, access to screen 2 (Chart - Analytics Data)
 
 ## 1.4 Operations
-- When user click input form, the line will change from gray to green.
-- Text "Your origin URL" is hidden when user enter any characters into input form.
-- When user point button, button will brighter.
-- Invalid characters are entered, Red warning text will appear in the middle of the screen.
-- Valid characters is entered, When button is clicked, table the analytics data is add the data line or  displayed in screen with the first access of the user.
-- Item 3: Link is entered by the user, display the first 64 characters.
-- Item 4: shorten URL, is clicked to access the original link.
+- When user click input form, the line color changes from gray to green
+- Text in item 1 is hidden when user enter any characters into input form
+- Click on "Shorten URL", if:
+    - [Invalid characters](https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1#15-validates) are entered
+        - Item 3: Link is entered by the user, display the first 64 characters.
+        - Item 4: Shorten URL is clicked to access the original link. 
+    - Valid characters is entered, [https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1#11-screen-name-or-function](Figure 2) is displayed below
+- Click Item 7
+- Click Item 9
 
 ## 1.5 Validates
-- Max of string length that user input into 'Item 1': 256
 - The application warn in the case:
-    - The string entered only numbers.
-    - Not contain HyperText Transfer Protocol
-    - Not contain space.
+    - The string entered only numbers
+    - Not contain Hyper Text Transfer Protocol
+    - Contain space
+    - string length that user input into 'Item 1' longer than 256
 ## 1.6 Error
 Error occurs when url does not exist.
 # 2. Internal Specification
@@ -44,15 +48,11 @@ Error occurs when url does not exist.
 ![](http://i.imgur.com/sf6rcxU.png)
 * key_link: is primary key, not duplicate, consists of 6 characters, are generated randomly by [0,9],[a,z] and [A,Z].
 
-        Example: ley_link: "aBh4jo"
+        Example: key_link's value is "aBh4jo"
         Shorten URL: cus.dev.cybozu.xyz/aBh4jo   
 
 * original_link: less than 256 characters.
 * created_time: Save time each time the link is created.
 
-### 2.1.2 Source code design Database
-        cus/cus.sql
-# 3. Restriction
-
-When a link is added two or more times, it is created with the new "key_link" to consume the data.
-
+### 2.1.2 File SQL
+    Filename: cus.sql
