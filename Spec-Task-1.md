@@ -3,7 +3,8 @@
 ## 1.1 Screen name or function
 * Figure 1:
 ![](http://i.imgur.com/125ijMD.png)
-* Figure 2: https://goo.gl/xsm1B8
+* Figure 2:
+![](http://i.imgur.com/MxO6gaM.png)
 
 ### 1.2 Summary 
 User can input link URL in text input Figure 1.
