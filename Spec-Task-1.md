@@ -34,7 +34,7 @@ Browser of user
 Button Button when clicked, access to screen (2) Chart
 
 ### 1.4 Operations
-Screen 1
+
 - When user click input form, the line will change from gray to green.
 
 - Text "Your origin URL" is hidden when user enter any characters into input form.
