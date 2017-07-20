@@ -1,15 +1,19 @@
 # Charts
 # 1. Specification
-### 1.1 Screen name or function
-* Figure 1: ![](http://i.imgur.com/cYzWsxW.png)
+## 1.1 Screen name or function
+* Figure 1:
+![](http://i.imgur.com/u7KBmp5.png)
 
+* Figure 2:
+![](http://i.imgur.com/QWAmv3d.png)
 
-* Figure 2: ![](http://i.imgur.com/RFgsrZD.png)
+* Figure 3:
+![](http://i.imgur.com/lbG7ywz.png)
 
+* Figure 4:
+![](http://i.imgur.com/H8SsTZt.png)
 
-* Figure 3: ![](http://i.imgur.com/3cpDezv.png)
-
-### 1.2 Summary
+## 1.2 Summary
 
 Analytics data can be displayed on charts: Total Click, Browsers.
 
@@ -17,12 +21,18 @@ User can specify a timeframe to display the analytics data on the chart. e.g 2 h
 
 ### 1.3 Item descriptions
 - Item 1
+Show information about analytics data
+Link (Blue text) is clicked to access the original link.  
+
+- Item 2
 The total number of times the button was clicked since it was created.
 
-- Item 2:
+- Item 3:
+Text "all time" will gray background when user point.
+When click "all time" will show option elements. 
 Timeframe: To statistics the number of clicks: all time, two hours, day, week month.
 
-- Item 3
+- Item 4:
 Statistics by chart columns, link are clicked by browsers like: chrome, coccoc browser, ...
 
 ### 1.6 Error
