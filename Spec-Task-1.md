@@ -1,4 +1,4 @@
-# Shortener Feature Specication 
+# Shortener URL 
 # 1. Specification
 ## 1.1 Screen name or function
 * Figure 1: https://goo.gl/8P8SUh
@@ -19,7 +19,8 @@ Guided text
 Button submit link URL
 * Item 4: 
 Warn validate input
-
+* Item 5
+Table analytics data
 
 ### 1.4 Operations
 Screen 1
@@ -32,7 +33,7 @@ Screen 1
 - Invalid characters are entered, Red warning text will appear in the middle of the screen.
 
 
-- Valid characters is entered, When button is clicked, information is displayed in screen.
+- Valid characters is entered, When button is clicked, # Item 5 is add the data line or  displayed in screen with the first access of the user.
 
 - When user click link Shorten URL, Users can access the original link.
 
@@ -50,10 +51,22 @@ Error occurs when url does not exist.
 # 2. Internal Specification
 ### 2.1 Data
 2.1.1 Design Database
-// hinh anh
-- "key_link": is primary key, not duplicate, consists of 6 characters, are generated randomly by [0,9],[a,z] and [A,Z].
+![](http://i.imgur.com/sf6rcxU.png)
+* key_link: is primary key, not duplicate, consists of 6 characters, are generated randomly by [0,9],[a,z] and [A,Z].
+
+  Example: ley_link: "aBh4jo"
+           Shorten URL: cus.dev.cybozu.xyz/aBh4jo   
+
+* original_link: less than 256 characters.
+
+* created_time: Save time each time the link is created.
 
 2.1.2 Source code design Database
 cus/cus.sql
 # 3. Restriction
+
 When a link is added two or more times, it is created with the new "key_link" to consume the data.
+# The analytics data
+#1. Interface
+// hinh anh
+#
