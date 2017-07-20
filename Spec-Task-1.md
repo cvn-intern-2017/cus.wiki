@@ -81,7 +81,3 @@ cus/cus.sql
 
 When a link is added two or more times, it is created with the new "key_link" to consume the data.
 
-### 1.4 Operations
-### 1.6 Error
-An error occurred while not connecting to the database.
-# 2. Internal Specification
