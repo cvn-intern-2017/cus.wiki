@@ -57,9 +57,9 @@ Screen 1
 
 - The application warn in the case:
 
-The string entered only numbers.
-Not contain host name.
-Not contain space.
++ The string entered only numbers.
++ Not contain host name.
++ Not contain space.
 ### 1.6 Error
 Error occurs when url does not exist.
 # 2. Internal Specification
