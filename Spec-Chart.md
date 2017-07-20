@@ -2,8 +2,8 @@
 # 1. Specification
 ### 1.1 Screen name or function
 * Figure 1: ![](http://i.imgur.com/cYzWsxW.png)
-* Figure 2: ![](http://imgur.com/yRyMA2h)
-* Figure 3: ![](blob:http://imgur.com/a163acea-c734-4056-8c46-e1e30cce49c0)
+* Figure 2: ![](http://i.imgur.com/RFgsrZD.png)
+* Figure 3: ![](http://i.imgur.com/3cpDezv.png)
 
 ### 1.2 Summary
 
