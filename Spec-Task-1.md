@@ -19,10 +19,7 @@ Guided text
 Button submit link URL
 * Item 4: 
 Warn validate input
-* Item 5: 
-URL Shortened 
-* Item 5: 
-Button done
+
 
 ### 1.4 Operations
 Screen 1
@@ -34,19 +31,10 @@ Screen 1
 
 - Invalid characters are entered, Red warning text will appear in the middle of the screen.
 
-Screen 2
 
-- Valid characters is entered, When button is clicked, Pop up will appear and the screen will be covered with a gray mask.
+- Valid characters is entered, When button is clicked, information is displayed in screen.
 
 - When user click link Shorten URL, Users can access the original link.
-
-- When user point button "DONE", button will brighter.
-
-- When the user clicks out of the popup, popup is closed.
-
-- When user point button "DONE", button will brighter.
-
-- when Button "DONE" is clicked, Pop up is closed, screen as Figure 1 appear.
 
 ### 1.5 Validates
 
