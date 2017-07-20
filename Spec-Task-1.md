@@ -4,7 +4,7 @@
 * Figure 1:
 ![](http://i.imgur.com/125ijMD.png)
 * Figure 2:
-![](http://i.imgur.com/MxO6gaM.png)
+![](http://i.imgur.com/3vqGZV4.png)
 
 ### 1.2 Summary 
 User can input link URL in text input Figure 1.
@@ -35,9 +35,10 @@ Screen 1
 
 - Valid characters is entered, When button is clicked, table the analytics data is add the data line or  displayed in screen with the first access of the user.
 
-- Item 4: blue text, is clicked to access the original link.
+- Item 3: Link is entered by the user, display the first 64 characters.
 
-- When user click link Shorten URL, Users can access the original link.
+- Item 4: shorten URL, is clicked to access the original link.
+
 
 ### 1.5 Validates
 
@@ -56,8 +57,8 @@ Error occurs when url does not exist.
 ![](http://i.imgur.com/sf6rcxU.png)
 * key_link: is primary key, not duplicate, consists of 6 characters, are generated randomly by [0,9],[a,z] and [A,Z].
 
-  Example: ley_link: "aBh4jo"
-           Shorten URL: cus.dev.cybozu.xyz/aBh4jo   
+        Example: ley_link: "aBh4jo"
+        Shorten URL: cus.dev.cybozu.xyz/aBh4jo   
 
 * original_link: less than 256 characters.
 
