@@ -1,6 +1,6 @@
 # Shortener URL 
 # 1. Specification
-## 1.1 Screen name or function
+### 1.1 Screen name or function
 * Figure 1:
 ![](http://i.imgur.com/125ijMD.png)
 * Figure 2:
@@ -33,7 +33,9 @@ Screen 1
 - Invalid characters are entered, Red warning text will appear in the middle of the screen.
 
 
-- Valid characters is entered, When button is clicked, # Item 5 is add the data line or  displayed in screen with the first access of the user.
+- Valid characters is entered, When button is clicked, table the analytics data is add the data line or  displayed in screen with the first access of the user.
+
+- ItemClick on the link to the original
 
 - When user click link Shorten URL, Users can access the original link.
 
