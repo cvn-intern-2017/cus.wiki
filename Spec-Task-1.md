@@ -1,7 +1,8 @@
 # Shortener URL 
 # 1. Specification
 ## 1.1 Screen name or function
-* Figure 1: https://goo.gl/8P8SUh
+* Figure 1:
+![](http://i.imgur.com/125ijMD.png)
 * Figure 2: https://goo.gl/xsm1B8
 
 ### 1.2 Summary 
