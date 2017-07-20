@@ -1,0 +1,9 @@
+##1. Input Form:
+### 1.1 Invalid data
+- Error when invalid url
+### 1.2 Valid data
+- Show information on screen
+##2. Information
+- Click into shorten url with redirects to the original link
+
+
