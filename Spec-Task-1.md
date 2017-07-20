@@ -19,8 +19,19 @@ Guided text
 Button submit link URL
 * Item 4: 
 Warn validate input
-* Item 5
+
 Table analytics data
+
+* Item 5
+Create time
+* Item 6
+Original link
+* Item 7:
+Shorten URL
+* Item 8
+Browser of user
+* Item 9
+Button Button when clicked, access to screen (2) Chart
 
 ### 1.4 Operations
 Screen 1
@@ -69,7 +80,3 @@ cus/cus.sql
 # 3. Restriction
 
 When a link is added two or more times, it is created with the new "key_link" to consume the data.
-# The analytics data
-#1. Interface
-// hinh anh
-#
