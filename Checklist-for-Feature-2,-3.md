@@ -4,3 +4,4 @@
 
 ## **2. Chart:**
 - Shortened URL had not used before, and don't have info for statistic.
+- User chooses timeframes to display Statistical Charts.
