@@ -1,37 +1,28 @@
-# Shortener URL 
+# Feature 1
 # 1. Specification
 ### 1.1 Screen name or function
 * Figure 1:
 ![](http://i.imgur.com/125ijMD.png)
+
 * Figure 2:
 ![](http://i.imgur.com/3vqGZV4.png)
 
 ### 1.2 Summary 
-User can input link URL in text input Figure 1.
+User can input link URL in text input figure 1.
 Button can be submitted to appear figure 2.
 
 ### 1.3 Item descriptions
-* Item 1: 
-Text input
-* Item 2: 
-Guided text
-* Item 3: 
-Button submit link URL
-* Item 4: 
-Warn validate input
-
-Table analytics data
-
-* Item 5
-Create time
-* Item 6
-Original link
-* Item 7:
-Shorten URL
-* Item 8
-Browser of user
-* Item 9
-Button Button when clicked, access to screen (2) Chart
+* Item 1: text input
+* Item 2: placeholder text
+* Item 3: button submit to shorten URL
+* * Submitted: display figure 2, include item 4,5,6,7,8,9 
+* * Error: [Error can be occurred](https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1/_edit#16-error)
+* Item 4: label for item 5,6,7,8
+* Item 5: display created time that 
+* Item 6: display original link user shorten URL by clicking 'item 2'
+* Item 7: display shorten URL that user can directly click to access original link 
+* Item 8: This is browser name that user use to shorten this URL in 'item 1'
+* Item 9: click on this item, access to screen 2 (Chart - Analytics Data)
 
 ### 1.4 Operations
 
