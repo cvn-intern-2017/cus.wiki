@@ -9,9 +9,7 @@
 ### 1.2 Summary 
 User can input link URL in text input Figure 1.
 Button can be submitted to appear figure 2.
-![](https://lh6.googleusercontent.com/CBk3FgdkreqEh3b98X4frZ7Evn4lmLF82cfNbr-8ntw-XcRfFyDGW3FoJCjdMFu7mYo6XSX2m8lDgJo=w1724-h888)
 
-![](https://lh5.googleusercontent.com/UJ3_1o5bvH_rz1AUR5uybNQ8veLTCvrU1RQew6mGBGqz_jAvQFaiNkVDOnxn2XU3_t6_qmzN63TJSq0=w1724-h888)
 ### 1.3 Item descriptions
 * Item 1: 
 Text input
