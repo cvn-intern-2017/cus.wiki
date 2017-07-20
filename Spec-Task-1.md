@@ -16,7 +16,7 @@ Button can be submitted to appear figure 2.
 * Item 2: placeholder text
 * Item 3: button submit to shorten URL
 * * Submitted: display figure 2, include item 4,5,6,7,8,9 
-* * Error: [Error can be occurred](https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1/_edit#16-error)
+* * Error: [Error can be occurred](https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1#16-error)
 * Item 4: label for item 5,6,7,8
 * Item 5: display created time that 
 * Item 6: display original link user shorten URL by clicking 'item 2'
