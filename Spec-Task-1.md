@@ -35,7 +35,7 @@ Screen 1
 
 - Valid characters is entered, When button is clicked, table the analytics data is add the data line or  displayed in screen with the first access of the user.
 
-- ItemClick on the link to the original
+- Item 4: blue text, is clicked to access the original link.
 
 - When user click link Shorten URL, Users can access the original link.
 
