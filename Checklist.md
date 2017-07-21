@@ -9,14 +9,20 @@
    * Try to make a XSS attack.
    * Click "Shorten URL" button, but nothing in the text input area.
    * User use a full original link in the text input area, but click "Shorten URL" button many times.
-## **2. Redirect New URL:**
+## **2. Redirect to original URL:**
 - Success:
-   * Input a valid url in the address bar.
+   * Input a valid url with a valid key in the address bar.
 - Fail:
    * Input a url with invalid key.
    * Input a invalid url.
    * Try to make a XSS attack.
-## **5. Run on Browsers, Plaforms:**
+## **3. Analystics Data UI:**
+- Success:
+   * Input a valid url, which has valid syntax with a valid key.
+- Fail:
+   * Input a url with invalid key.
+   * Try to make a XSS attack.
+## **4. Run on Browsers, Plaforms:**
 - Run application on Browsers which is supported: 
   * Chrome 35+
   * Firefox 31+
