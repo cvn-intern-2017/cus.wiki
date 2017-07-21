@@ -1,4 +1,5 @@
 # Bao gồm 2 table
+![](http://i.imgur.com/sf6rcxU.png)
 ## 1. url: for feature 1 (Shorten URL)	
 * **key_link**: char(6) - lưu chuỗi chính xác 6 kí tự.
 
