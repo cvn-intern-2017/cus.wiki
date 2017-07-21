@@ -31,22 +31,22 @@ Button can be submitted to appear figure 2.
         - Item 3: Link is entered by the user, display the first 64 characters.
         - Item 4: Shorten URL is clicked to access the original link. 
     - Valid characters is entered, [https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1#11-screen-name-or-function](Figure 2) is displayed below
-- Click Item 7
-- Click Item 9
+- Click Item 7: user can directly click to access original link
+- Click Item 9: user can access to screen 2 (Chart - Analytics Data)
 
 ## 1.5 Validates
 - The application warn in the case:
     - The string entered only numbers
     - Not contain Hyper Text Transfer Protocol
     - Contain space
-    - string length that user input into 'Item 1' longer than 256
+    - String length that user input into 'Item 1' longer than 256
 ## 1.6 Error
 Error occurs when url does not exist.
 # 2. Internal Specification
 ## 2.1 Data
 ### 2.1.1 Design Database
 ![](http://i.imgur.com/sf6rcxU.png)
-* key_link: is primary key, not duplicate, consists of 6 characters, are generated randomly by [0,9],[a,z] and [A,Z].
+* key_link: is primary key, not duplicate, consists of 6 characters, is generated randomly from [0-9a-zA-Z].
 
         Example: key_link's value is "aBh4jo"
         Shorten URL: cus.dev.cybozu.xyz/aBh4jo   
