@@ -33,9 +33,9 @@ When click "all time" will show option elements.
 Timeframe: To statistics the number of clicks: all time, two hours, day, week month.
 
 - Item 4:
-Statistics by chart columns, link are clicked by browsers like: chrome, coccoc browser, ...
+Statistics by chart columns, link is clicked by browsers like: chrome, coccoc browser.
 
 ### 1.6 Error
 An error occurred while not connecting to the database.
-
 # 2. Internal Specification
+Get data based on the key_link in the database.
