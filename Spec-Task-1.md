@@ -34,14 +34,14 @@ Button can be submitted to appear figure 2.
 - Click Item 7: user can directly click to access original link
 - Click Item 9: user can access to screen 2 (Chart - Analytics Data)
 
-## 1.5 Validates
+## 1.5 Validates in Item 1
 - The application warn in the case:
     - The string entered only numbers
     - Not contain Hyper Text Transfer Protocol
     - Contain space
     - String length that user input into 'Item 1' longer than 256
 ## 1.6 Error
-- Error occurs when url in Item 1 is invalid
+- [Validates in Item 1](https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1#15-validates):Warn when url in Item 1 is invalid
 - System will redirect user to page 404:
     - when shorten URL with a invalid key part is accessed in the address bar
     - when key part is not in consist
