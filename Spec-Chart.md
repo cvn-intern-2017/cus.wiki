@@ -24,6 +24,7 @@ Timeframe: To statistics the number of clicks: all time, two hours, day, week mo
 Statistics by chart columns, link is clicked by browsers like: chrome, coccoc, firefox, IE, opera, ...
 
 ## 1.4 Error
-An error occurred while not connecting to the database.
+An error occurred while not connecting to the database
 # 2. Internal Specification
-Get data based on the key_link in the database.
+- Schema: [Acess](https://github.com/cvn-intern-2017/cus/wiki/Database-for-CUS-project)
+- Insert: when user click on Shorten Link
