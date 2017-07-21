@@ -55,5 +55,5 @@ Error occurs when url does not exist.
 * created_time: Save time each time the link is created.
 
 ### 2.1.2 File SQL
-    Filename: cus.sql
-    Link: 
+    Filename: [cus.sql](https://github.com/cvn-intern-2017/cus/blob/master/cus.sql)
+   
