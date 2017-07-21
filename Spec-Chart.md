@@ -1,41 +1,29 @@
-# Charts
+# Feature 2: Display analytics data and charts
 # 1. Specification
 ## 1.1 Screen name or function
-* Figure 1:
-![](http://i.imgur.com/u7KBmp5.png)
-
-* Figure 2:
-![](http://i.imgur.com/QWAmv3d.png)
-
-* Figure 3:
-![](http://i.imgur.com/lbG7ywz.png)
-
-* Figure 4:
-![](http://i.imgur.com/H8SsTZt.png)
+* Figure 1:![](http://i.imgur.com/u7KBmp5.png)
+* Figure 2:![](http://i.imgur.com/QWAmv3d.png)
+* Figure 3:![](http://i.imgur.com/lbG7ywz.png)
+* Figure 4:![](http://i.imgur.com/H8SsTZt.png)
 
 ## 1.2 Summary
-
 Analytics data can be displayed on charts: Total Click, Browsers.
-
 User can specify a timeframe to display the analytics data on the chart. e.g 2 hours, day, month, year, all time.
 
-### 1.3 Item descriptions
+## 1.3 Item descriptions
 - Item 1
 Show information about analytics data
 Link (Blue text) is clicked to access the original link.  
-
 - Item 2
 The total number of times the button was clicked since it was created.
-
 - Item 3:
 Text "all time" will gray background when user point.
 When click "all time" will show option elements. 
 Timeframe: To statistics the number of clicks: all time, two hours, day, week month.
-
 - Item 4:
-Statistics by chart columns, link is clicked by browsers like: chrome, coccoc browser.
+Statistics by chart columns, link is clicked by browsers like: chrome, coccoc, firefox, IE, opera, ...
 
-### 1.6 Error
+## 1.4 Error
 An error occurred while not connecting to the database.
 # 2. Internal Specification
 Get data based on the key_link in the database.
