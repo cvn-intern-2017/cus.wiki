@@ -41,7 +41,10 @@ Button can be submitted to appear figure 2.
     - Contain space
     - String length that user input into 'Item 1' longer than 256
 ## 1.6 Error
-Error occurs when url does not exist.
+- Error occurs when url in Item 1 is invalid
+- System will redirect user to page 404:
+    - when shorten URL with a invalid key part is accessed in the address bar
+    - when key part is not in consist
 # 2. Internal Specification
 ## 2.1 Data
 ### 2.1.1 Design Database
