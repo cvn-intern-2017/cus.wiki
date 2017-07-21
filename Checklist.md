@@ -17,5 +17,10 @@
    * Input a invalid url.
    * Try to make a XSS attack.
 ## **5. Run on Browsers, Plaforms:**
-- Run application on Browsers which is supported: Google Chrome, Firefox...
-
+- Run application on Browsers which is supported: 
+  * Chrome 35+
+  * Firefox 31+
+  * Safari 7+ 
+  * Opera
+  * Edge
+  * IE 10+
