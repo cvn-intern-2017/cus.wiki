@@ -28,5 +28,5 @@ Statistics by chart columns, link is clicked by browsers like: chrome, coccoc, f
 An error occurred while not connecting to the database.
 When the user enters key_link does not exist on the browser, the site will be redirected to the page 404.
 # 2. Internal Specification
-- Schema: [Acess](https://github.com/cvn-intern-2017/cus/wiki/Database-for-CUS-project)
+- Schema: [Access](https://github.com/cvn-intern-2017/cus/wiki/Database-for-CUS-project)
 - Insert: when user click on Shorten Link
