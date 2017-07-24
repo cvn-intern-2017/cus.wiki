@@ -28,14 +28,14 @@ khi input vào một form và hiển thị kết quả ra tại màn hình đó 
                 return ;
             }
             loading = true;
-            var val = document.getElementById("input_here").value;
+            var val = document.getElementById("input_here").value; // lay du lieu nhap vao tu form
             $.ajax({
                 type: 'post',
                 url: 'fetch.php',
                 data: {
                 },
                 success: function (response) {
-                    var content = document.getElementById("div_content");
+                    var content = document.getElementById("div_content"); // hien thi du lieu trong div_content
                     content.innerHTML = content.innerHTML+response;
 
                 }
