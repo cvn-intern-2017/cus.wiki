@@ -1,17 +1,17 @@
-# Bao gồm 2 table
+# Includes 2 tables
 ![](http://i.imgur.com/sf6rcxU.png)
 ## 1. url: for feature 1 (Shorten URL)	
-* **key_link**: char(6) - lưu chuỗi chính xác 6 kí tự.
+* **key_link**: char(6) - Save string exactly 6 characters.
 
-        Ví dụ: URL: cus.dev.cybozu.xyz/aBh4jo
+        Example: URL: cus.dev.cybozu.xyz/aBh4jo
     
-        => Field này sẽ lưu chuỗi "aBh4jo"
+        => Field save: "aBh4jo"
 
-* original_link: varchar(256) - link gốc, tối đa 256 kí tự
-* created_time: timestamp - lưu thời gian mỗi khi thêm 1 record
+* original_link: varchar(256) - original link, Maximum of 256 characters.
+* created_time: timestamp - Save time each time you add a record.
 ## 2. access: for feature 2,3 (Data, Chart) 
 * **id**: int(11) - auto increament
-* **key_short_link**: char(6) - reference từ "url" table
-* browser: varchar(50) - lưu chuỗi nhận biết user click từ browser nào
-* created_time: timestamp - lưu thời gian mỗi khi thêm 1 record
+* **key_short_link**: char(6) - reference from "url" table
+* browser: varchar(50) - Save the string to identify the user accessing the link from the browser.
+* created_time: timestamp - The record time is created.
 
