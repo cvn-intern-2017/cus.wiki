@@ -8,7 +8,7 @@
     - template_c: tự sinh các file compile (hiện tại chưa cần quan tâm các file trong này)
 
 # Xây dựng cusSmarty riêng
-* tạo file [https://github.com/cvn-intern-2017/cus/blob/master/smarty/cusSmarty.php](cusSmarty.php) trong folder smarty, đây là class cấu hình đương dẫn đến các folder nêu trên trước khi sử dụng
+* tạo file **cusSmarty.php** trong folder smarty, đây là class cấu hình đương dẫn đến các folder nêu trên trước khi sử dụng
 
         PATH_SMARTY: đường dẫn đến folder 'smarty' được định nghĩa trên ở file index.php
 
@@ -19,7 +19,7 @@
     - navigation.tpl
     - main.tpl: đây là file mà nếu ở controller gọi view nào thì file này sẽ include view đó vào kết hợp với 3 file trên tạo thành 1 page hoàn chỉnh.
 * Do controller gọi view nên smarty chủ yếu sử dụng ở controller: 
-* Ở file [https://github.com/cvn-intern-2017/cus/blob/master/Controllers/Base_Controller.php](Base_Controller.php):
+* Ở file **Base_Controller.php**:
     - Gọi file cusSmarty.php đã cấu hình trên
     - Cú pháp assign:
 
