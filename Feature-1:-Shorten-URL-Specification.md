@@ -30,7 +30,7 @@ Button can be submitted to appear figure 2.
     - [Invalid characters](https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1#15-validates) are entered
         - Item 3: Link is entered by the user, display the first 64 characters.
         - Item 4: Shorten URL is clicked to access the original link. 
-    - Valid characters is entered, [https://github.com/cvn-intern-2017/cus/wiki/Spec-Task-1#11-screen-name-or-function](Figure 2) is displayed below
+    - Valid characters is entered, Figure 2 is displayed below
 - Click Item 7: user can directly click to access original link
 - Click Item 9: user can access to screen 2 (Chart - Analytics Data)
 
