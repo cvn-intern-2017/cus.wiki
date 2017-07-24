@@ -18,7 +18,7 @@ Button can be submitted to appear figure 2.
    - Error: [Error](https://github.com/cvn-intern-2017/cus/wiki/Feature-1:-Shorten-URL-Specification#16-error)
 * Item 4: label for item 5,6,7,8
 * Item 5: display created time that 
-* Item 6: display original link user shorten URL by clicking 'item 2'
+* Item 6: Link is entered by the user, display the first 64 characters.
 * Item 7: display shorten URL that user can directly click to access original link 
 * Item 8: This is browser name that user use to shorten this URL in 'item 1'
 * Item 9: click on this item, access to screen 2 (Chart - Analytics Data)
@@ -27,10 +27,8 @@ Button can be submitted to appear figure 2.
 - When user click input form, the line color changes from gray to green
 - Text in item 1 is hidden when user enter any characters into input form
 - Click on "Shorten URL", if:
-    - Invalid characters are entered
-        - Item 3: Link is entered by the user, display the first 64 characters.
-        - Item 4: Shorten URL is clicked to access the original link. 
-    - Valid characters is entered, Figure 2 is displayed below
+    - Invalid characters are entered: Display warning.
+    - Valid characters is entered, Figure 2 is displayed below 
 - Click Item 7: user can directly click to access original link
 - Click Item 9: user can access to screen 2 (Chart - Analytics Data)
 
