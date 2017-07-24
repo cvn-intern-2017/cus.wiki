@@ -16,7 +16,7 @@ User can specify a timeframe to display the analytics data on the chart. e.g 2 h
 Show information about analytics data
 Link (Blue text) is clicked to access the original link.  
 - Item 2
-The total number of times the link URL was clicked since it was created.
+The total number of times the link URL was clicked and accessed in address bar since it was created.
 - Item 3:
 Text "all time" will gray background when user point.
 When click "all time" will show option elements. 
