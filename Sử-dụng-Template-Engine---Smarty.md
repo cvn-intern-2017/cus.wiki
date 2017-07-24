@@ -25,6 +25,7 @@
 
         assign('var', $var): parameter thứ nhất là biến của file .tpl, thứ 2 là biến của php
         ==> assign('view', PATH_VIEW.'/'.$view.'/'.$view.'.tpl'); nghĩa là gửi đường dẫn param2 thông qua biến view
+
     - cú pháp display();   
 
         $this->smarty->display("master_layout.tpl"); // gửi đến file master_layout.tpl
