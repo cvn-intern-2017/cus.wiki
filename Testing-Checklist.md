@@ -5,7 +5,7 @@
    * Input valid analystics data url in the address bar to redirect to analystics data link of shortend link.
 - Fail:
    * Input a invalid url in the text input area.
-   * Input a SQL query in the text input area, in order to try to attack SQL injection.
+   * Try to make a SQL injection attack.
    * Try to make a XSS attack.
    * Click "Shorten URL" button, but nothing in the text input area.
    * User use a full original link in the text input area, but click "Shorten URL" button many times.
