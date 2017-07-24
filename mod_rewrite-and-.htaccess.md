@@ -9,21 +9,13 @@
     + Save lại file.
  - B2: Tạo file .htaccess trong thư mục cus, copy đoạn code sau và save lại:
 
-       RewriteEngine on  
+       RewriteEngine On
 
-       RewriteRule UI/css/materialize.min.css UI/css/materialize.min.css  
+       RewriteCond %{REQUEST_FILENAME} !-d  
 
-       RewriteRule UI/css/style.css UI/css/style.css  
+       RewriteCond %{REQUEST_FILENAME} !-f  
 
-       RewriteRule UI/js/materialize.min.js UI/js/materialize.min.js  
-
-       RewriteRule UI/js/jquery-2.1.1.min.js UI/js/jquery-2.1.1.min.js  
-
-       RewriteRule ^[^(UI/css/)(UI/js/)] index.php  
+       RewriteRule ^ index.php [L]
      
  - Giải thích:
-    + Với mod_rewrite, ta có thể định nghĩa các Regular Expression(RexEp) - một biểu thức hình thức để định nghĩa 1 chuỗi string có "hình thức" đúng theo rules của biểu thức định nghĩa.
-    + `RewriteEngine on ` : enable RewriteEngine cho thư mục.
-    + Trong RewriteEngine có lệnh:  `RewriteRule original_rules result_rules`
-      * original_rules là 1 biểu thức RexEp để định nghĩa 1 request gửi tới thư mục root.
-      * result_rules: là 1 biểu thức RexEp để định nghĩa 1 request được gọi tới thật sự.
+    + Ý nghĩa của đoạn code trên là kiểm tra xem có thư mục, hoặc file mà request yêu cầu không. Nếu có thì chuyển hướng đến địa chỉ, nếu không thì chuyển hướng đến file index.
