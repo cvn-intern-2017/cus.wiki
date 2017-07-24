@@ -15,7 +15,7 @@ Button can be submitted to appear figure 2.
    - When user begin to input, it hides
 * Item 3: button submit to shorten URL
    - Submitted: display figure 2, include item 4,5,6,7,8,9 
-   - Error:[Error](https://github.com/cvn-intern-2017/cus/wiki/Feature-1:-Shorten-URL-Specification#16-error)
+   - Error: [Error](https://github.com/cvn-intern-2017/cus/wiki/Feature-1:-Shorten-URL-Specification#16-error)
 * Item 4: label for item 5,6,7,8
 * Item 5: display created time that 
 * Item 6: display original link user shorten URL by clicking 'item 2'
