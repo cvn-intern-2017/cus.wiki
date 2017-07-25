@@ -6,38 +6,36 @@ khi input vào một form và hiển thị kết quả ra tại màn hình đó 
 - load.php: lấy các đối tượng cần show ra view.
 - index.php: file chứa html quy định cách hiển thị dữ liệu và gọi đến insert.php và load.php.
 
-
-        function  showData() {
-            insert();
-            loadmore()
-
-        }
-        function insert() {
-            $.ajax({
-                type: 'post',
-                url: 'insert.php',
-                data: {
-                }
-            });
-
-        }
-        function loadmore()
-
-        {
-            if (loading) {
-                return ;
-            }
-            loading = true;
-            var val = document.getElementById("input_here").value; // lay du lieu nhap vao tu form
-            $.ajax({
-                type: 'post',
-                url: 'fetch.php',
-                data: {
-                },
-                success: function (response) {
-                    var content = document.getElementById("div_content"); // hien thi du lieu trong div_content
-                    content.innerHTML = content.innerHTML+response;
-
-                }
-            });
-        }
+```js
+function  showData() {
+  insert();
+  loadmore();
+}
+function insert() {
+  $.ajax({
+    type: 'post',
+    url: 'insert.php',
+    data: {
+    }
+  });
+}
+function loadmore(){
+  if (loading) {
+    return ;
+  }
+  loading = true;
+  // lay du lieu nhap vao tu form
+  var val = document.getElementById("input_here").value;
+  $.ajax({
+    type: 'post',
+    url: 'fetch.php',
+    data: {
+    },
+    success: function (response) {
+      // hien thi du lieu trong div_content
+      var content = document.getElementById("div_content");
+      content.innerHTML = content.innerHTML+response;
+    }
+  });
+}
+```
