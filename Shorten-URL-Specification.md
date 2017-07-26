@@ -1,21 +1,19 @@
 # 1. Specification
 ## 1.1 Screen name or function
 Figure 1:
-
-![](https://camo.githubusercontent.com/4af1fc086f7f3ccbedfe94ed5d11dc1553bdb102/687474703a2f2f692e696d6775722e636f6d2f313235696a4d442e706e67)
-
+![](http://i.imgur.com/z5z2k08.png)
 Figure 2:
 
 ![](http://i.imgur.com/MoYB7Dg.png)
 
 ## 1.2 Summary
-User can input link URL in text input figure 1. Button can be submitted to appear figure 2.
+User can input link URL in text input Figure 1. Button can be submitted to appear Figure 2.
 
 ## 1.3 Item descriptions
-* Item 1: text input
-* Item 2: placeholder text
-  * Display "Nhập link cần rút gọn" string
+* Item 1: placeholder text
+  * Display "Input your link here" string
   * When user begin to input, it hides
+* Item 2: text input
 * Item 3: button submit to shorten URL. Submitted: display figure 2
 * Item 4: label for item 5,6,7
 * Item 5: Link is entered by the user, display the first 64 characters.
@@ -23,7 +21,7 @@ User can input link URL in text input figure 1. Button can be submitted to appea
 * Item 7: click on this item, access to screen 2 (Chart - Analytics Data)
 
 ## 1.4 Operations
-* When user click input form, the line color changes from gray to green
+* When user click Item 2, the line color changes from gray to green
 * Text in item 1 is hidden when user enter any characters into input form
 * Click on "Shorten URL":
   * Invalid characters are entered: Display warning.
@@ -31,15 +29,14 @@ User can input link URL in text input figure 1. Button can be submitted to appea
 * Click Item 6: user can directly click to access original link
 * Click Item 7: user can access to screen 2 (Chart - Analytics Data)
 
-## 1.5 Validates in Item 1
+## 1.5 Validates in Item 2
 The application warn in the case:
 * The string entered only numbers
 * Not contain Hyper Text Transfer Protocol
 * Contain space
-* String length that user input into 'Item 1' longer than 256
 
 ## 1.6 Error
-* Validates in Item 1: Warning when url in Item 1 is invalid
+* Validates in Item 2: Warning when URL in Item 2 is invalid
 * System will redirect user to page 404:
   * when shorten URL with a invalid key part is accessed in the address bar
   * when key part doesn't exist in Database.
