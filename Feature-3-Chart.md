@@ -19,5 +19,4 @@ Example: ![](http://i.imgur.com/a9qegvX.png)
 - Chart is displayed under [Feature 2](https://github.com/cvn-intern-2017/cus/wiki/Feature-2-:-Display-analytics-data.#1-specification)
 - User can specify a timeframe to display the analytics data with each Browser on the chart. e.g 2 hours, day, month, year, all time.
 - When user hover column chart,  Item 3 is displayed.
-* Figure 3:![](http://i.imgur.com/mN389qA.png)
 
