@@ -13,6 +13,7 @@ Original link.
 The total number of times the link Shorten URL was clicked and accessed in address bar since it was created.
 ## 1.4 Operation
 When opening the browser, add "+" sign to the end of the link to access the analysis page.
+Example: ![](http://i.imgur.com/a9qegvX.png)
 ## 1.5 Error
 - When the user enters Shorten URL does not exist on the browser, the site will be redirected to the page 404.
 
