@@ -21,8 +21,7 @@ The total number of times the link URL was clicked and accessed in address bar s
 Text "all time" will gray background when user point.
 When click "all time" will show option elements. 
 Timeframe: To statistics the number of clicks: all time, two hours, day, week month.
-- Item 4:
-Statistics by chart columns, link is clicked by browsers like: chrome, coccoc, firefox, IE, opera.
+
 
 ## 1.5 Error
 An error occurred while not connecting to the database.
