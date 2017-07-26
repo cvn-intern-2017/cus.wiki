@@ -22,10 +22,8 @@ Text "all time" will gray background when user point.
 When click "all time" will show option elements. 
 Timeframe: To statistics the number of clicks: all time, two hours, day, week month.
 
-
 ## 1.5 Error
 An error occurred while not connecting to the database.
 When the user enters key_link does not exist on the browser, the site will be redirected to the page 404.
 # 2. Internal Specification
-- Schema: [Access](https://github.com/cvn-intern-2017/cus/wiki/Database-for-CUS-project)
 - Insert: when user click on Shorten Link
