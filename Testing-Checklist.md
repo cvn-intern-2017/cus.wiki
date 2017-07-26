@@ -22,7 +22,7 @@
 - Fail:
    * Input a url with invalid key.
    * Try to make a XSS attack.
-## **4. Run on Browsers, Plaforms:**
+## **4. Run on Browsers:**
 - Run application on Browsers which is supported: 
   * Chrome 35+
   * Firefox 31+
