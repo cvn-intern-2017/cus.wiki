@@ -5,6 +5,8 @@
 - When opening the browser, add "+" sign to the end of the link to access the analysis page
 - Chart is displayed under [Feature 2](https://github.com/cvn-intern-2017/cus/wiki/Feature-2-:-Display-analytics-data.#1-specification)
 - User can specify a timeframe to display the analytics data with each Browser on the chart. e.g 2 hours, day, month, year, all time.
+- When user hover column chart, The number of clicks will be displayed with corresponding Timeframe.
+* Figure 3:![](http://i.imgur.com/mN389qA.png)
 ## 3 Item descriptions
 Item 3: 
 - Text "all time" will gray background when user hover.
