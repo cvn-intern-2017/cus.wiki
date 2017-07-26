@@ -1,4 +1,4 @@
-## **1. Form input original url:**
+## **1. Form input original url: (Feature 1)**
 - Success:
    * Input valid url in the text input area, and click "Shorten URL" button.
    * Input vaild shortened url in the address bar to redirect to original link.
@@ -16,7 +16,7 @@
    * Input a url with invalid key.
    * Input a invalid url.
    * Try to make a XSS attack.
-## **3. Analystics Data UI:**
+## **3. Analystics Data UI: (Feature 2&3)**
 - Success:
    * Input a valid url, which has valid syntax with a valid key.
 - Fail:
