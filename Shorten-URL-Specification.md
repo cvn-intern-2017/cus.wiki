@@ -16,8 +16,7 @@ User can input link URL in text input figure 1. Button can be submitted to appea
 * Item 2: placeholder text
   * Display "Nhập link cần rút gọn" string
   * When user begin to input, it hides
-* Item 3: button submit to shorten URL
- * Submitted: display figure 2
+* Item 3: button submit to shorten URL. Submitted: display figure 2
 * Item 4: label for item 5,6,7
 * Item 5: Link is entered by the user, display the first 64 characters.
 * Item 6: display shorten URL that user can directly click to access original link
