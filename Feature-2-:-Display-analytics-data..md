@@ -1,10 +1,8 @@
-# Feature 2: Display analytics data
 # 1. Specification
 ## 1.1 Screen name or function
 * Figure 1:![](http://i.imgur.com/u7KBmp5.png)
 * Figure 2:![](http://i.imgur.com/QWAmv3d.png)
 * Figure 3:![](http://i.imgur.com/lbG7ywz.png)
-* Figure 4:![](http://i.imgur.com/H8SsTZt.png)
 ## 1.2 Operation
 When opening the browser, add "+" sign to the end of the link to access the analysis page.
 ## 1.3 Summary
