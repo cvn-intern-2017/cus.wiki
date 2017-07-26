@@ -6,7 +6,7 @@
 - Feature 3: Specification Feature 3: Chart [here](https://github.com/cvn-intern-2017/cus/wiki/Specification-Feature-3:-Chart)
 
 ## Test List
-- Test List[](https://github.com/cvn-intern-2017/cus/wiki/Testing-Checklist)
+- Testing Checklist [here](https://github.com/cvn-intern-2017/cus/wiki/Testing-Checklist)
 
 ## Research:
 - Ajax [here](https://github.com/cvn-intern-2017/cus/wiki/Ajax)
@@ -17,8 +17,8 @@
 
 - MVC and Generation a Random String [here](https://github.com/cvn-intern-2017/cus/wiki/Research:-MVC-and-Generation-a-Random-String)
 
-- Smarty Template [here](https://github.com/cvn-intern-2017/cus/wiki/S%E1%BB%AD-d%E1%BB%A5ng-Template-Engine---Smarty)
+- Template Engine Smarty [here](https://github.com/cvn-intern-2017/cus/wiki/S%E1%BB%AD-d%E1%BB%A5ng-Template-Engine---Smarty)
 
 ## Document project
 - Requirements [here](https://github.com/cvn-intern-2017/cus/wiki/Requirements)
-- Database [here](https://github.com/cvn-intern-2017/cus/wiki/Database-for-CUS-project)
+- Database for CUS project [here](https://github.com/cvn-intern-2017/cus/wiki/Database-for-CUS-project)
