@@ -43,7 +43,7 @@ The application warn in the case:
 * Validates in Item 1: Warning when url in Item 1 is invalid
 * System will redirect user to page 404:
   * when shorten URL with a invalid key part is accessed in the address bar
-  * when key part is not in consist
+  * when key part doesn't exist in Database.
 * System will redirect user to page maintenance:
   * when have a database operations 's error 
 # 2. Internal Specification
