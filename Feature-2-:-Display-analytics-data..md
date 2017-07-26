@@ -24,4 +24,4 @@ Timeframe: To statistics the number of clicks: all time, two hours, day, week mo
 An error occurred while not connecting to the database.
 When the user enters key_link does not exist on the browser, the site will be redirected to the page 404.
 # 2. Internal Specification
-- Insert: when user click on Shorten Link
+- Insert: A new Access Record is inserted when user access Shorten Link.
