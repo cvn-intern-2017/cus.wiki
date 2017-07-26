@@ -13,8 +13,8 @@ The total number of times the link URL was clicked and accessed in address bar s
 ## 1.4 Operation
 When opening the browser, add "+" sign to the end of the link to access the analysis page.
 ## 1.5 Error
-An error occurred while not connecting to the database. the site will be redirected to the page Maintenance.
+- An error occurred while not connecting to the database. the site will be redirected to the page Maintenance.
 
-When the user enters Shorten URL does not exist on the browser, the site will be redirected to the page 404.
+- When the user enters Shorten URL does not exist on the browser, the site will be redirected to the page 404.
 # 2. Internal Specification
 - Insert: A new Access Record is inserted when user access Shorten Link.
