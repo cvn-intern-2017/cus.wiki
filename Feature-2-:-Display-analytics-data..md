@@ -6,18 +6,12 @@
 When opening the browser, add "+" sign to the end of the link to access the analysis page.
 ## 1.3 Summary
 Analytics data can be displayed on charts: Total Click, Browsers.
-User can specify a timeframe to display the analytics data on the chart. e.g 2 hours, day, month, year, all time.
-
 ## 1.4 Item descriptions
 - Item 1
 Show information about analytics data
 Link (Blue text) is clicked to access the original link.  
 - Item 2
 The total number of times the link URL was clicked and accessed in address bar since it was created.
-- Item 3:
-Text "all time" will gray background when user point.
-When click "all time" will show option elements. 
-Timeframe: To statistics the number of clicks: all time, two hours, day, week month.
 
 ## 1.5 Error
 An error occurred while not connecting to the database.
