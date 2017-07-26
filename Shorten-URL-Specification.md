@@ -18,8 +18,7 @@ User can input link URL in text input figure 1. Button can be submitted to appea
   * When user begin to input, it hides
 * Item 3: button submit to shorten URL
  * Submitted: display figure 2
- * Error: Error
-* Item 4: label for item 5,6,7.
+* Item 4: label for item 5,6,7
 * Item 5: Link is entered by the user, display the first 64 characters.
 * Item 6: display shorten URL that user can directly click to access original link
 * Item 7: click on this item, access to screen 2 (Chart - Analytics Data)
@@ -27,9 +26,9 @@ User can input link URL in text input figure 1. Button can be submitted to appea
 ## 1.4 Operations
 * When user click input form, the line color changes from gray to green
 * Text in item 1 is hidden when user enter any characters into input form
-* Click on "Shorten URL", if:
- * Invalid characters are entered: Display warning.
- * Valid characters is entered, Figure 2 is displayed below
+* Click on "Shorten URL":
+  * Invalid characters are entered: Display warning.
+  * Valid characters is entered, Figure 2 is displayed below
 * Click Item 6: user can directly click to access original link
 * Click Item 7: user can access to screen 2 (Chart - Analytics Data)
 
@@ -43,9 +42,10 @@ The application warn in the case:
 ## 1.6 Error
 * Validates in Item 1: Warning when url in Item 1 is invalid
 * System will redirect user to page 404:
- * when shorten URL with a invalid key part is accessed in the address bar
- * when key part is not in consist
-
+  * when shorten URL with a invalid key part is accessed in the address bar
+  * when key part is not in consist
+* System will redirect user to page maintenance:
+  * when have a database operations 's error 
 # 2. Internal Specification
 
 ## 2.1 Database
