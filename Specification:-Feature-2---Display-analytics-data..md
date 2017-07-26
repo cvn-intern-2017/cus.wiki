@@ -15,8 +15,10 @@ The total number of times the link Shorten URL was clicked and accessed in addre
 When opening the browser, add "+" sign to the end of the link to access the analysis page.
 Example: ![](http://i.imgur.com/a9qegvX.png)
 ## 1.5 Error
-- When the user enters Shorten URL does not exist on the browser, the site will be redirected to the page 404.
-
-- An error occurred while not connecting to the database. the site will be redirected to the page Maintenance.
+- System will redirect user to page 404:
+    - when shorten URL with a invalid key part is accessed in the address bar
+when key part doesn't exist in Database.
+- System will redirect user to page maintenance:
+    - when have a database operations 's error
 # 2. Internal Specification
 - Insert: A new Access Record is inserted when user access Shorten Link.
