@@ -1,4 +1,4 @@
-# Feature 2: Display analytics data and charts
+# Feature 2: Display analytics data
 # 1. Specification
 ## 1.1 Screen name or function
 * Figure 1:![](http://i.imgur.com/u7KBmp5.png)
