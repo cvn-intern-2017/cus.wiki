@@ -29,8 +29,9 @@ User can input link URL in text input Figure 1. Button can be submitted to appea
 * Click Item 6: user can directly click to access original link
 * Click Item 7: user can access to screen 2 (Chart - Analytics Data)
 
-## 1.5 Validates in Item 2
-The application warn in the case:
+## 1.5 Validates in Item 1
+The application warn when click Item 3 in case: 
+* No characters are entered
 * The string entered only numbers
 * Not contain Hyper Text Transfer Protocol
 * Contain space
