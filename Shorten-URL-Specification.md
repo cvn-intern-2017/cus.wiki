@@ -27,7 +27,7 @@ User can input link URL in text input figure 1. Button can be submitted to appea
 * Text in item 1 is hidden when user enter any characters into input form
 * Click on "Shorten URL":
   * Invalid characters are entered: Display warning.
-  * Valid characters is entered, Figure 2 is displayed below
+  * Valid characters is entered, load page again and Figure 2 is displayed below
 * Click Item 6: user can directly click to access original link
 * Click Item 7: user can access to screen 2 (Chart - Analytics Data)
 
