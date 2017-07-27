@@ -17,7 +17,7 @@
 
 - [MVC and Generation a Random String](https://github.com/cvn-intern-2017/cus/wiki/MVC-and-Generation-a-Random-String)
 
-- [Template Engine Smarty](https://github.com/cvn-intern-2017/cus/wiki/S%E1%BB%AD-d%E1%BB%A5ng-Template-Engine---Smarty)
+- [Template Engine Smarty](https://github.com/cvn-intern-2017/cus/wiki/Template-Engine---Smarty)
 
 ## Document project
 - [Requirements](https://github.com/cvn-intern-2017/cus/wiki/Requirements)
