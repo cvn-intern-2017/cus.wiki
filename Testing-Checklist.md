@@ -14,14 +14,16 @@
    * Input a valid url with a valid key in the address bar.
 - Fail:
    * Input a url with invalid key.
-   * Input a invalid url.
+   * Input a invalid url in address bar.
    * Try to make a XSS attack.
+   * Try to make a SQL injection.
 ## **3. Analystics Data UI: (Feature 2&3)**
 - Success:
    * Input a valid url, which has valid syntax with a valid key.
 - Fail:
    * Input a url with invalid key.
    * Try to make a XSS attack.
+   * Try to make a SQL injection.
 ## **4. Run on Browsers:**
 - Run application on Browsers which is supported: 
   * Chrome 35+
