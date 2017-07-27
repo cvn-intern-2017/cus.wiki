@@ -26,6 +26,10 @@ User can input link URL in text input Figure 1. Button can be submitted to appea
 * Click on "Shorten URL":
   * Invalid characters are entered: Display warning:  Alert with text "You must enter the link!!! "
   * Valid characters is entered, load page again and Figure 2 is displayed below
+  * Each link url has only one shortened link.
+  * If the user enters a shortened url, a new short url will be generated and the program is still running properly.
+
+Example: ![](http://i.imgur.com/MTTvegB.png) 
 * Click Item 6: user can directly click to access original link
 * Click Item 7: user can access to screen 2 (Chart - Analytics Data)
 
