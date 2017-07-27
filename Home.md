@@ -13,7 +13,7 @@
 
 - [Mod-rewrite and htacces](https://github.com/cvn-intern-2017/cus/wiki/mod_rewrite-and-.htaccess)
 
-- [Rule Code Style ](https://github.com/cvn-intern-2017/cus/wiki/Qui-%C4%91%E1%BB%8Bnh-Code-Style)
+- [Rule Code Style ](https://github.com/cvn-intern-2017/cus/wiki/Rule-Code-Style)
 
 - [MVC and Generation a Random String](https://github.com/cvn-intern-2017/cus/wiki/Research:-MVC-and-Generation-a-Random-String)
 
