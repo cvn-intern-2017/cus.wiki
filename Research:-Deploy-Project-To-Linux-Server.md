@@ -14,7 +14,7 @@ cd /var/www/
 git clone https://github.com/cvn-intern-2017/cus.git
 ```
 
-4. Config root directory for server:
+4. Config root directory and enable mod_rewrite for server:
 - B1: ``sudo vi /etc/apache2/apache2.conf``
 - B2: Edit line: ``<Directory /var/www/>`` to ``<Directory /var/www/cus/>`` and `AllowOverride None` of this scope to `AllowOverride All` .
 - B3: ``sudo vi /etc/apache2/sites-available/000-default.conf``.
