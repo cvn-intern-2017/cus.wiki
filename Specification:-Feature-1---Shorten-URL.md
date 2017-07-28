@@ -39,19 +39,19 @@ User can input link URL in text input Figure 1. Button can be submitted to appea
 
   * Valid characters is entered, load page again and Figure 2 is displayed below
   * Each link url has only one shortened link.
-  * If the user enters a shortened url, a new short url will be generated and the program is still running properly.
+  * If the user enters a shortened url, a new shorten url will be generated and the program is still running properly.
 
 Example: ![](http://i.imgur.com/MTTvegB.png) 
 * Click Item 6: user can directly click to access original link
 * Click Item 7: user can access to screen 2 (Chart - Analytics Data)
 
-## 1.5 Validates in Item 1
+## 1.5 Validates in Item 2
 The application warn when click Item 3 in case: 
 * No characters are entered
-
-* The string entered only numbers
+* Only numbers
 * Not contain Hyper Text Transfer Protocol
 * Contain space
+* Longer than 65234 characters
 
 ## 1.6 Error
 * Validates in Item 2: Warning when URL in Item 2 is invalid
@@ -60,11 +60,12 @@ The application warn when click Item 3 in case:
   * when key part doesn't exist in Database.
 * System will redirect user to page maintenance:
   * when have a database operations 's error 
+
 # 2. Internal Specification
 
 ## 2.1 Database
 
-![](http://i.imgur.com/DBmnh2m.png)
+![](http://imgur.com/fcQ5QjL)
 
 ## 2.2 How to generate the key of URL  
 * key of URL: consists of 6 characters `[a-zA-Z0-9]`. It contains 62 letters
