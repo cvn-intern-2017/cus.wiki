@@ -24,7 +24,19 @@ User can input link URL in text input Figure 1. Button can be submitted to appea
 * When user click Item 2, the line color changes from gray to green
 * Text in item 1 is hidden when user enter any characters into input form
 * Click on "Shorten URL":
-  * Invalid characters are entered: Display warning:  Alert with text "You must enter the link!!! "
+  * Invalid characters are entered. Display warning:
+    * "Please input your link": When the user has not entered any characters but press Item 3.
+       ![](http://i.imgur.com/UUv4Djt.png)
+    * "Make sure the URL is less than 65234 characters": When a user enters Link that is longer than 65234 characters.
+
+       ![](http://i.imgur.com/5ArsRsH.png)
+    * "Invalid URL": When a user enters a URL that is not in the correct format.
+
+       ![](http://i.imgur.com/cxb7yio.png)
+        - Example of a valid link:
+
+            ``https://github.com/cvn-intern-2017/cus/wiki/``
+
   * Valid characters is entered, load page again and Figure 2 is displayed below
   * Each link url has only one shortened link.
   * If the user enters a shortened url, a new short url will be generated and the program is still running properly.
@@ -36,6 +48,7 @@ Example: ![](http://i.imgur.com/MTTvegB.png)
 ## 1.5 Validates in Item 1
 The application warn when click Item 3 in case: 
 * No characters are entered
+
 * The string entered only numbers
 * Not contain Hyper Text Transfer Protocol
 * Contain space
