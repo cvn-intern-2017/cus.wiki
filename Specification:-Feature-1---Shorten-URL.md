@@ -65,7 +65,7 @@ The application warn when click Item 3 in case:
 
 ## 2.1 Database
 
-![](http://imgur.com/fcQ5QjL)
+![](http://i.imgur.com/fcQ5QjL.png)
 
 ## 2.2 How to generate the key of URL  
 * key of URL: consists of 6 characters `[a-zA-Z0-9]`. It contains 62 letters
