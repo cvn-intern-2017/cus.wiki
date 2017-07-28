@@ -19,6 +19,7 @@
 
 - [Template Engine Smarty](https://github.com/cvn-intern-2017/cus/wiki/Template-Engine---Smarty)
 
+- [Deploy Linux Server](https://github.com/cvn-intern-2017/cus/wiki/Research:-Deploy-Project-To-Linux-Server)
 ## Document project
 - [Requirements](https://github.com/cvn-intern-2017/cus/wiki/Requirements)
 - [Database for CUS project](https://github.com/cvn-intern-2017/cus/wiki/Database-for-CUS-project)
