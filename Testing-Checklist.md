@@ -31,4 +31,4 @@
   * Safari 7+ 
   * Opera
   * Edge
-  * IE 10+
+  * IE 11.1+
