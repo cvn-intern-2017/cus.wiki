@@ -17,6 +17,7 @@ Các mốc dữ liệu tự động thay đổi tùy vào data hiển thị
     - dữ liệu truyền vào
 
             var data = google.visualization.arrayToDataTable([
+                // truyền data vào
 
                 ['Browser', 'Clicked Time'],
 
@@ -29,10 +30,11 @@ Các mốc dữ liệu tự động thay đổi tùy vào data hiển thị
                 ['Opera', 20]
 
             ]);
-    - Customize chart theo ý
+    - Customize chart theo ý: tham khảo [here](https://developers.google.com/chart/interactive/docs/gallery/barchart)
 
           var options = {
                 title: 'Analytic Browser',
+                colors: ['#2ECCFA'],
                 chartArea: {width: '30%'},
                 hAxis: {
                     title: '',
