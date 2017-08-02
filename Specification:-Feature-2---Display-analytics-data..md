@@ -1,12 +1,12 @@
 # 1. Specification
 ## 1.1 Screen name or function
-* Figure 1:![](http://i.imgur.com/y7RlcIl.png)
+* Figure 1:![](http://i.imgur.com/mOrnxSJ.png)
 * Figure 2:!![](http://i.imgur.com/2OfGPpx.png)
 ## 1.2 Summary
 Analytics data can be displayed: The total number of times Shorten URL is clicked since  was created
 ## 1.3 Item descriptions
 - Item 1
-Link Shorten is clicked to access the original link.  
+Created time of Shorten URL.  
 - Item 2
 Original link.
 - Item 3
