@@ -1,6 +1,6 @@
 ## 1 Screen name or function
 * Figure 1:![](http://i.imgur.com/QysHbu2.png)
-* Figure 2:![](http://i.imgur.com/6qKltJz.png)
+* Figure 2:![](http://i.imgur.com/tq35u2C.png)
 ## 2 Item descriptions
 Item 1: 
 - Text "all time" will gray background when user hover.
