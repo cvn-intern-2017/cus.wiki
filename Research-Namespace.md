@@ -1,5 +1,5 @@
 ##1. Namespace:
-Đặt tên cho 1 class, phương thức trong class để gọi từ file khác mà không cần include hay require.
+Đặt tên cho 1 class, phương thức trong class để gọi từ file khác mà không cần include hay requir
 ##2. Ưu
 Giải quyết tình trạng tên các Class trùng nhau khi nhiều người làm 1 dự án.
 ## 3. Cách dùng:
