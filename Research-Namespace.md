@@ -1,6 +1,6 @@
-##1. Namespace:
+## 1. Namespace:
 Đặt tên cho 1 class, phương thức trong class để gọi từ file khác mà không cần include hay require nhiều lần.
-##2. Ưu
+## 2. Ưu
 Giải quyết tình trạng tên các Class trùng nhau khi nhiều người làm 1 dự án.
 ## 3. Cách dùng:
 Để khai báo namespace trong PHP: trên đầu file ta đặt
