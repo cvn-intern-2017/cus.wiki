@@ -1,5 +1,7 @@
 ##1. Namespace:
+Đặt tên cho 1 class, phương thức trong class để gọi từ file khác mà không cần include hay require.
 ##2. Ưu
+Giải quyết tình trạng tên các Class trùng nhau khi nhiều người làm 1 dự án.
 ## 3. Cách dùng:
 Để khai báo namespace trong PHP: trên đầu file ta đặt
 
@@ -11,17 +13,23 @@ Trong class cần implpement phương thức từ 1 class khác, ta dùng:
 `use Name\tên_class_muốn_gọi;`
 
 use sẽ được đặt dưới namespace.
-1 cách tổng quát:
 
-        <?php
-        namespace nguoilon;
+### Cách dùng:
+file: BaseService.php
+```php
+<?php
+  namespace base;
 
-        include 'ConNguoi.php';
-
-        use connguoi\ConNguoi;
-
-        class NguoiLon extends ConNguoi{
-    //code
+  class BaseService{
 }
+```
+file: Service.php
+```php
+<?php
+  namespace Service;
 
+  use base\BaseService as MyService;
 
+  class Service extends MyService{
+}
+```
