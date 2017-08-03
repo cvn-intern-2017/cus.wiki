@@ -13,15 +13,4 @@ Trong class cần implpement phương thức từ 1 class khác, ta dùng:
 use sẽ được đặt dưới namespace.
 1 cách tổng quát:
 
-        <?php
-        namespace nguoilon;
-
-        include 'ConNguoi.php';
-
-        use connguoi\ConNguoi;
-
-        class NguoiLon extends ConNguoi{
-    //code
-}
-
 
