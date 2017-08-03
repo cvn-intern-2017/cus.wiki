@@ -1,5 +1,5 @@
 ##1. Namespace:
-Đặt tên cho 1 class, phương thức trong class để gọi từ file khác mà không cần include hay requir
+Đặt tên cho 1 class, phương thức trong class để gọi từ file khác mà không cần include hay require nhiều lần.
 ##2. Ưu
 Giải quyết tình trạng tên các Class trùng nhau khi nhiều người làm 1 dự án.
 ## 3. Cách dùng:
@@ -12,7 +12,7 @@ Trong class cần implpement phương thức từ 1 class khác, ta dùng:
 
 `use Name\tên_class_muốn_gọi;`
 
-use sẽ được đặt dưới namespace.
+use sẽ được đặt dưới namespace. Có thể đặt định danh cho namespace bằng "as".
 
 ### Cách dùng:
 file: BaseService.php
