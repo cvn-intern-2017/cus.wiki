@@ -35,3 +35,8 @@
                 throw new PDOExpception();
             }
 ``` 
+- Giải thích: khi 2 user cùng vào thực hiện tác vụ với database cùng 1 thời điểm. Với 2 thao tác select và insert:
+  - Giả sử user A thực hiện select, nếu user A thực hiện select xong trước thì sẽ chạy sang insert.
+  - Tại query này, do user B chưa commit và bảng vẫn bị khóa, nên user A sẽ bị quăng lỗi exception và bị rollback lại, tiếp tục chạy lại transaction.
+  - Trong lúc A bị rollback, user B đã thực hiện xong tác vụ insert và commit.
+  - Lúc này user A đã có thể thực hiện transaction mà không sợ bị khóa bảng bởi user B.
