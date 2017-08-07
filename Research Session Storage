@@ -14,7 +14,7 @@ Bộ nhớ trong các trình duyệt  - [Source](http://dev-test.nemikor.com/web
 ## 2. Cách sử dụng:
 Các câu lệnh của localStorage và sessionStorage giống nhau, khi muốn chuyển từ local sang session hoặc ngược lại chỉ cần thay "localStorage" bằng "sessionStorage".
 - Để xem Data lưu trữ trong Storage của trình duyệt thì nhấn F12 -> chọn thẻ Application -> Chọn LocalStorage hoặc SessionStorage
-- Kiểm tra xem trình duyệt có hỗ trợ Storage hay không:
+- Kiểm tra xem trình duyệt có hỗ trợ a hay không:
 ```js+php
 if (typeof(Storage) !== "undefined") {
     // Có hỗ trợ local storage
