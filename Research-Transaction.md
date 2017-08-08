@@ -15,28 +15,35 @@
 - Để giải quyết vấn đề này, ta có thể sử dụng transaction và cơ chế rollback của database.
 - Cụ thể như sau:
 ```
-            $retry = 0;
-            $notDone = true;
-            while($notDone && $retry < 10) {
-                try{
-                    $transaction->start();
-                    $transaction->setMode('SERIALIZABLE');
-                    // Một số tác vụ với database.
-                    $transaction->commit();
-                    $notDone = false;
-                }
-                catch (Exception $e){
-                    $transaction->rollBack();
-                     // Roll back lại môt số tác vụ không phải của database mà có liên quan.
-                    $retry++;
-                }
-            }
-            if($retry >= 10){
-                throw new PDOExpception();
-            }
+    $transaction->start();
+    $transaction->setMode('SERIALIZABLE');
+    // Một số tác vụ với database.
+    $transaction->commit();      
 ``` 
-- Giải thích: khi 2 user cùng vào thực hiện tác vụ với database cùng 1 thời điểm. Với 2 thao tác select và insert:
-  - Giả sử user A thực hiện select, nếu user A thực hiện select xong trước thì sẽ chạy sang insert.
-  - Tại query này, do user B chưa commit và bảng vẫn bị khóa, nên user A sẽ bị quăng lỗi exception và bị rollback lại, tiếp tục chạy lại transaction.
-  - Trong lúc A bị rollback, user B đã thực hiện xong tác vụ insert và commit.
-  - Lúc này user A đã có thể thực hiện transaction mà không sợ bị khóa bảng bởi user B.
+- Vấn đề nảy sinh: 
+  + Với serializable level thì khi 1 transaction đang được thực hiện thì nó sẽ lock bảng đang được thao tác, các thao tác từ các nguồn khác như insert/update/delete lên bảng sẽ không thực hiện được.
+  + Từ đó, ta có thể tránh được concurrent access.
+  + Thế nhưng với các xử lý này ta vẫn có thể gặp phải tình trạng deadlock. Deadlock là tình trạng các nguồn tranh chấp tài nguyên với nhau.
+    + Ví dụ: Nguồn A1 cần tài nguyên B2 sau đó mới commit giải phóng tài nguyên B1 đang nắm giữ được. Trong khi đó, nguồn A2 đang cần tài nguyên B1 để có thể hoàn thanh công việc và giải phóng B2. Từ đó dẫn đến A1 chờ A2 và A2 phải chờ A1, 2 nguồn chờ nhau dẫn đến lock cả tài nguyên B1,B2 vô thời hạn.
+ + Để giải quyết việc này, ta có thể sử dụng rollback và cho mỗi khi xảy ra deadlock thì các nguồn có thể retry thực hiện thao tác lại lần nữa. Ta implement ý tưởng này như sau:
+````
+    $retry = 0;
+    $notDone = true;
+    while($notDone && $retry < 10) {
+        try{
+            $transaction->start();
+            $transaction->setMode('SERIALIZABLE');
+            // Một số tác vụ với database.
+            $transaction->commit();
+            $notDone = false;
+        }
+        catch (Exception $e){
+            $transaction->rollBack();
+            // Roll back lại môt số tác vụ không phải của database mà có liên quan.
+            $retry++;
+        }
+    }
+    if($retry >= 10){
+        throw new PDOException();
+    }
+````
