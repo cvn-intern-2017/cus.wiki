@@ -1,7 +1,7 @@
 ## Specification:
-- [Feature 1: Shorten URL](https://github.com/cvn-intern-2017/cus/wiki/Specification-Feature-1---Shorten-URL)
-- [Feature 2: Display analytics data](https://github.com/cvn-intern-2017/cus/wiki/Specification-Feature-2---Display-analytics-data.)
-- [Feature 3: Chart](https://github.com/cvn-intern-2017/cus/wiki/Specification-Feature-3---Chart)
+- [Feature 1: Shorten URL](https://github.com/cvn-intern-2017/cus/wiki/Specification-Feature-1-Shorten-URL)
+- [Feature 2: Display analytics data](https://github.com/cvn-intern-2017/cus/wiki/Specification-Feature-2-Display-analytics-data.)
+- [Feature 3: Chart](https://github.com/cvn-intern-2017/cus/wiki/Specification-Feature-3-Chart.)
 ## Test List
 - [Testing Checklist](https://github.com/cvn-intern-2017/cus/wiki/Testing-Checklist)
 ## Research:
