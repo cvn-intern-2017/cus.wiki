@@ -1,7 +1,7 @@
 ## 1. Kết quả in ra màn hình
 ![](http://i.imgur.com/1yTj3w5.png)
 
-Các mốc dữ liệu tự động thay đổi tùy vào data hiển thị
+Các mốc dữ liệu tự động thay đổi tùy vào data hiển thị.
 ## 2. Demo
 - Add thư viện:
         
@@ -17,11 +17,10 @@ Các mốc dữ liệu tự động thay đổi tùy vào data hiển thị
     - dữ liệu truyền vào
 
             var data = google.visualization.arrayToDataTable([
-                // truyền data vào
 
-                ['Browser', 'Clicked Time'],
+                ['Browser', 'Clicked Time'], // trong biểu đồ có bao nhiêu loại cột thì set ở đây (line a)
 
-                ['Firefox', 8],
+                ['Firefox', 8], // giá trị theo từng trường ở line a
 
                 ['Chrome', 37],
 
