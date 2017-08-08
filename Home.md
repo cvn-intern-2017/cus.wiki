@@ -9,7 +9,7 @@
 - [Mod-rewrite and htacces](https://github.com/cvn-intern-2017/cus/wiki/Research-mod_rewrite-and-.htaccess)
 - [Rule Code Style ](https://github.com/cvn-intern-2017/cus/wiki/Rule-Code-Style)
 - [MVC and Generation a Random String](https://github.com/cvn-intern-2017/cus/wiki/Research-MVC-and-Generation-a-Random-String)
-- [Template Engine Smarty](https://github.com/cvn-intern-2017/cus/wiki/Research-Template-Engine---Smarty)
+- [Template Engine Smarty](https://github.com/cvn-intern-2017/cus/wiki/Research-Template-Engine-Smarty)
 - [Deploy Linux Server](https://github.com/cvn-intern-2017/cus/wiki/Research-Deploy-Project-To-Linux-Server)
 - [Autoloading](https://github.com/cvn-intern-2017/cus/wiki/Research-Autoload)
 - [Transaction](https://github.com/cvn-intern-2017/cus/wiki/Research-Transaction)
