@@ -22,7 +22,8 @@ Tạo 2 file php: index.php và load.php
     </div>
 </center>
 Giải thích:
-</body>```
+</body>
+```
 
   - Phần xử lí ajax đặt trong header của HTML
 
@@ -54,10 +55,11 @@ Giải thích:
                }
            });
        }
-   </script>```
+   </script>
+```
 Giải thích:
- - $(document).ready(function(): hàm tự động load khi toàn bộ giao diện được load.
- - $("#load").click(function(): button có id "load" khi được click thì sẽ thực hiện
++ $(document).ready(function(): hàm tự động load khi toàn bộ giao diện được load.
++ $("#load").click(function(): button có id "load" khi được click thì sẽ thực hiện
 
 - load.php: lấy dữ liệu trong Database.
 
@@ -71,5 +73,6 @@ while($row = mysqli_fetch_array($select,MYSQLI_ASSOC))
 {
     echo "<p class='result'>".$row['key_url']."<br>"."</p>";
 }
-?> ```
+?> 
+```
 Giải thích: file này thực hiện kết nối và thực thi các câu query truy vấn dữ liệu để gửi về index.php
