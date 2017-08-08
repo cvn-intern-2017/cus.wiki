@@ -1,6 +1,6 @@
 ## 1. Namespace:
 Đặt tên cho 1 lớp, 1 hằng hoặc 1 hàm để gọi từ file khác.
-## 2. Ưu
+## 2. Ưu điểm
 Giải quyết tình trạng tên các Class trùng nhau khi nhiều người làm 1 dự án.
 ## 3. Cách dùng:
 Để khai báo namespace trong PHP: trên đầu file ta đặt
