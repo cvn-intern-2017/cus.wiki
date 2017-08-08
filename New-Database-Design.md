@@ -16,4 +16,9 @@
 - Trong thiết kế cũ, mỗi lần user access vào 1 link, thì ta sẽ phải thêm 1 record mới vào database để ghi nhận. Với thiết kế kiểu này, khi số lượng record quá lớn, database server có thể sẽ sập.
 - Để tránh trường hợp này, ta thiết kế lại database mới. Ta record lại các lần access bằng cách ghi lại thời gian access vào cùng 1 field clicked_time. Mỗi khi 1 user access vào link đó thì ta sẽ update lại record access của link đó, thêm vào field clicked_time thời gian của lần access đó.
 - Ví dụ:
- Giả sử ban đầu
+ Giả sử ban đầu ta có record như sau: 
+
+![](http://i.imgur.com/Mgp0syU.png)
+- Khi user access vào link này trên cùng 1 browser, ta sẽ update lại record này, thêm thời gian mới vào clicked_time.
+
+![](http://i.imgur.com/nbYJIik.png)
