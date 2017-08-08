@@ -30,20 +30,36 @@ Các mốc dữ liệu tự động thay đổi tùy vào data hiển thị
                 ['Opera', 20]
 
             ]);
-    - Customize chart theo ý: tham khảo [here](https://developers.google.com/chart/interactive/docs/gallery/barchart)
+    - Customize chart theo ý: stroke-color, stroke-width, fill color,... tham khảo [here](https://developers.google.com/chart/interactive/docs/gallery/barchart)
+
 
           var options = {
                 title: 'Analytic Browser',
                 colors: ['#2ECCFA'],
                 chartArea: {width: '30%'},
                 hAxis: {
-                    title: '',
+                    title: 'The text describes the horizontal column of the chart',
                     minValue: 0
                 },
                 vAxis: {
-                    title: ''
+                    title: 'The text describes the vertical column of the chart'
                 }
             };
+
+      Nếu muốn custumize theo từng dòng cụ thể thì có thể khai báo như sau:
+
+        `['Browser', 'Clicked Time', { role: 'style' } ],`
+
+        Và các cột của biểu đồ sẽ set giá trị style như sau:
+
+        `['Opera', 14, 'color: #76A7FA']`
+
+        OR with more properties
+
+       ` ['Chrome', 22, 'stroke-color: #703593; stroke-width: 4; fill-color: #C5A5CF']`
+
+        ![](http://i.imgur.com/YVzxID7.png)
+
     -  nơi muốn hiển thị lên html - ở đây là 1 div có id = "chart_div".
 
         `var chart = new google.visualization.BarChart(document.getElementById('chart_div'));`
