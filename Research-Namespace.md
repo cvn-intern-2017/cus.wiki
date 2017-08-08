@@ -14,6 +14,7 @@ Trong class cần implpement phương thức từ 1 class khác, ta dùng:
 `use Name\tên_class_muốn_gọi;`
 
 use sẽ được đặt dưới namespace. Nếu tên định danh quá dài, có thể dùng từ khóa **AS** để định danh chúng.
+`use MyFolder\MyNameSpaceOfApplication AS Base ;`
 
 ### Cách dùng:
 file: Test1.php 
