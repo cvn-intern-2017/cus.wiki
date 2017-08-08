@@ -37,7 +37,7 @@ Trong đó:
 **==> Đến đây,** chạy lên `composer install` ngay trong folder project của bạn.
 Nó sẽ đưa tất cả dependencies của dự án vào thư mục mang tên **vendor** và thực hiện các công việc cần thiết khác. Cùng lúc đó nó sẽ tạo ra file **composer.lock** để biết là composer đã được thiết lặp tại folder mình và kiểm tra thử thư mục **vendor** xem sẽ thấy các thư viện đã được tải về và một file **autoload.php**
 
-# 5.File composer.lock làm gì?
+# 5.File composer.lock
 Công việc của nó là khóa lại các versions của các components đã sử dụng, điều này chắc chắn rằng mọi người làm việc với các versions giống nhau của các files. Ví dụ:
 
 * Trong Project, người A sửa dụng phiên bản smarty `3.1.*`
