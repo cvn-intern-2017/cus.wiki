@@ -32,4 +32,3 @@
 ![code random string 1](http://imgur.com/ww97N6T.png)
 * Ngoài ra, anh Nam cũng recommend một solution sử dụng hàm str_shuffle: <br>
 ![code random string 2](http://imgur.com/Q2DPNWl.png)
-
