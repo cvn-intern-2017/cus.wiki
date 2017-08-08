@@ -13,6 +13,9 @@
 - [Deploy Linux Server](https://github.com/cvn-intern-2017/cus/wiki/Research:-Deploy-Project-To-Linux-Server)
 - [Autoloading](https://github.com/cvn-intern-2017/cus/wiki/Research:-Autoload)
 - [Transaction](https://github.com/cvn-intern-2017/cus/wiki/Research:-Transaction)
+- [Storage](https://github.com/cvn-intern-2017/cus/wiki/Research:-Storage)
+- [Composer](https://github.com/cvn-intern-2017/cus/wiki/Research:-Composer)
+- [Namespace](https://github.com/cvn-intern-2017/cus/wiki/Research:-Namespace)
 ## Document project
 - [Requirements](https://github.com/cvn-intern-2017/cus/wiki/Requirements)
 - [Database for CUS project](https://github.com/cvn-intern-2017/cus/wiki/Database-for-CUS-project)
