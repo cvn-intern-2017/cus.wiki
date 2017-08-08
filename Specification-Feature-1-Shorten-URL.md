@@ -31,10 +31,21 @@ User can input link URL in text input Figure 1. Button can be submitted to appea
 
 ## 1.5 Validates in Item 1
 The application warn when click Item 3 in case: 
+
+In the case:
+
 * No characters are entered
+
+![](http://i.imgur.com/JBbiv8I.png)
+
+In the cases:
+
+* Contains UTF8 character.
 * The string entered only numbers
 * Not contain Hyper Text Transfer Protocol
 * Contain space
+
+![](http://i.imgur.com/1b7LvHu.png)
 
 ## 1.6 Error
 * Validates in Item 2: Warning when URL in Item 2 is invalid
@@ -47,7 +58,7 @@ The application warn when click Item 3 in case:
 
 ## 2.1 Database
 
-![](http://i.imgur.com/DBmnh2m.png)
+![](http://i.imgur.com/cK5AVi2.png)
 
 ## 2.2 How to generate the key of URL  
 * key of URL: consists of 6 characters `[a-zA-Z0-9]`. It contains 62 letters
