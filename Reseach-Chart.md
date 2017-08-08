@@ -1,69 +1,115 @@
-## 1. Kết quả in ra màn hình
+# 1. Kết quả in ra màn hình
 ![](http://i.imgur.com/1yTj3w5.png)
 
 Các mốc dữ liệu tự động thay đổi tùy vào data hiển thị.
-## 2. Demo
-- Add thư viện:
-        
-        <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
-- viết hàm hiển thị: tên tùy ý bên trong <script></script>
+* Chiều dọc liệt kê những browser.
+* Chiều ngang hiển thị, dánh đấu cột mốc số lượt click
 
-        google.charts.load('current', {packages: ['corechart', 'bar']});
+# 2. Demo
+Add thư viện:
+```html      
+<script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+```
 
-        google.charts.setOnLoadCallback(showChart);
+viết hàm hiển thị: tên tùy ý bên trong <script></script>
+```js
+  google.charts.load('current', {packages: ['corechart', 'bar']});
 
-        function showChart() {}
-- trong hàm showChart(): ta cần 3 biến
-    - dữ liệu truyền vào
+  google.charts.setOnLoadCallback(showChart);
 
-            var data = google.visualization.arrayToDataTable([
+  function showChart() {}
+```
 
-                ['Browser', 'Clicked Time'], // trong biểu đồ có bao nhiêu loại cột thì set ở đây (line a)
+trong hàm showChart(): ta cần khai báo 3 biến
+## 2.1 Dữ liệu truyền vào
+```js
+var data = google.visualization.arrayToDataTable([
+    ['Browser', 'Clicked Time'], // trong biểu đồ có bao nhiêu loại cột thì set ở đây (line a)
+    ['Firefox', 8], // giá trị theo từng trường ở line a
+    ['Chrome', 37],
+    ['Safari', 26],
+    ['Opera', 20]
+]);
+```
 
-                ['Firefox', 8], // giá trị theo từng trường ở line a
+## 2.2 Customize chart theo (stroke-color, stroke-width, fill color,...)
+Tham khảo thêm:
+ [here](https://developers.google.com/chart/interactive/docs/gallery/barchart)
 
-                ['Chrome', 37],
+```js
+var options = {
+    title: 'Analytic Browser',
+    colors: ['#2ECCFA'],
+    chartArea: {width: '30%'},
+    hAxis: {
+        title: 'The text describes the horizontal column of the chart',
+        minValue: 0
+    },
+    vAxis: {
+        title: 'The text describes the vertical column of the chart'
+    }
+};
+```
+Nếu muốn customize theo từng dòng cụ thể thì có thể khai báo như sau:
 
-                ['Safari', 26],
+`['Browser', 'Clicked Time', { role: 'style' } ],`
 
-                ['Opera', 20]
+Và các cột của biểu đồ sẽ set giá trị style như sau:
 
-            ]);
-    - Customize chart theo ý: stroke-color, stroke-width, fill color,... tham khảo [here](https://developers.google.com/chart/interactive/docs/gallery/barchart)
+`['Opera', 14, 'color: #76A7FA']`
 
+hoặc có thể nhiều thuộc tính hơn
 
-          var options = {
-                title: 'Analytic Browser',
-                colors: ['#2ECCFA'],
-                chartArea: {width: '30%'},
-                hAxis: {
-                    title: 'The text describes the horizontal column of the chart',
-                    minValue: 0
-                },
-                vAxis: {
-                    title: 'The text describes the vertical column of the chart'
-                }
-            };
+` ['Chrome', 22, 'stroke-color: #703593; stroke-width: 4; fill-color: #C5A5CF']`
 
-      Nếu muốn custumize theo từng dòng cụ thể thì có thể khai báo như sau:
+![](http://i.imgur.com/YVzxID7.png)
 
-        `['Browser', 'Clicked Time', { role: 'style' } ],`
+Chọn nơi muốn hiển thị lên html - ở đây là 1 div có id = "chart_div"
 
-        Và các cột của biểu đồ sẽ set giá trị style như sau:
+```js
+var chart = new google.visualization.BarChart(document.getElementById('chart_div'));
+chart.draw(data, options);
+```
 
-        `['Opera', 14, 'color: #76A7FA']`
+# 3. Trong project, file **analytic.tpl**
 
-        OR with more properties
-
-       ` ['Chrome', 22, 'stroke-color: #703593; stroke-width: 4; fill-color: #C5A5CF']`
-
-        ![](http://i.imgur.com/YVzxID7.png)
-
-    -  nơi muốn hiển thị lên html - ở đây là 1 div có id = "chart_div".
-
-        `var chart = new google.visualization.BarChart(document.getElementById('chart_div'));`
-
-- Cuối dùng thực hiện vẽ chart
-
-        `chart.draw(data, options);`
-        
+* Điều kiện cần là phải có data từ controller gửi qua để vẽ, cho nên đoạn code thực hiện nằm ở chủ yếu file analytic.tpl
+* Thực hiện đóng gói hàm vẽ ở `drawchart.js` có 2 tham số là timeframe và mảng dữ liệu để thống kê
+```js
+function draw(timeFrame,array){
+  google.charts.load('current', {
+    packages: ['corechart', 'bar']
+  });
+  google.charts.setOnLoadCallback(drawchart);
+  function drawchart(){
+    var data = google.visualization.arrayToDataTable(array);
+    var options = {
+      title: 'Analytic Browser ' + timeFrame,
+      colors: ['#29b6f6'],
+      chartArea: {
+        width: '50%'
+      },
+      hAxis: {
+        title: '',
+        minValue: 0
+      },
+      vAxis: {
+        title: '',
+      },
+      bar: {
+        groupWidth: "70%",
+      }
+    };
+    var chart = new google.visualization.BarChart(document.getElementById('chart_'+timeFrame));
+    chart.draw(data, options);
+  }
+}
+```
+* Đổ mảng dữ liệu từ smarty sang **javascript**, ví dụ timeFrame là **day** khai báo mảng, phần tử ban đầu là tiêu để 2 phương của biểu đồ cột.
+```js
+var arrDataDay = [['Browser', 'Clicked Time']];
+{foreach from = $data.day key = browser item = num}
+    arrDataDay.push(['{$browser}', {$num}]);
+{/foreach}
+```
+* Sử dụng `foreach` và phương thức `push` để chuyển từng phần tử qua javascript. Phía dưới, chỉ cần gọi hàm vẽ `draw('day',arrDataDay);` biểu đồ sẽ hiển thị như mong đợi
