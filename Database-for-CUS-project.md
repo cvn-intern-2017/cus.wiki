@@ -10,8 +10,8 @@
 * original_link: varchar(256) - original link, Maximum of 256 characters.
 * created_time: timestamp - Save time each time you add a record.
 ## 2. access: for feature 2,3 (Data, Chart) 
-* **id**: int(11) - auto increament
-* **key_short_link**: char(6) - reference from "url" table
+* id: int(11) - auto increament
+* key_short_link: char(6) - reference from "url" table
 * browser: varchar(50) - Save the string to identify the user accessing the link from the browser.
 * created_time: timestamp - The record time is created.
 
