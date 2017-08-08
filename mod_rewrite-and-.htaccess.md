@@ -18,4 +18,9 @@
        RewriteRule ^ index.php [L]
      
  - Giải thích:
-    + Ý nghĩa của đoạn code trên là kiểm tra xem có thư mục, hoặc file mà request yêu cầu không. Nếu có thì chuyển hướng đến địa chỉ, nếu không thì chuyển hướng đến file index.
+    + `RewriteEngine On`: là enable chức năng rewrite.
+    + `RewriteCond`: là lệnh kiểm tra request, đường dẫn url.
+      + `%{REQUEST_FILENAME}` là tên file/thư mục được request đến.
+      + Các option !-d/!-f là để check xem request gửi đến có là thư mục hay file đã tồn tại không.
+      + Ý nghĩa của 2 dòng này là để kiểm tra đường dẫn request đến có là folder hay file đã tồn tại không. Nếu không tồn tại thì thực hiện `RewriteRule` bên dưới. 
+    + `RewriteRule ^ index.php [L]` là thực hiện chuyển hướng request đến file index.php xử lý. Flag [L] nhằm khai báo rằng đây là Rule cuối của file .htaccess, thực thi rule này sẽ chấm dứt không thực thi nữa.
