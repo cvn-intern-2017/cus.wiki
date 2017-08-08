@@ -19,3 +19,4 @@
 ## Document project
 - [Requirements](https://github.com/cvn-intern-2017/cus/wiki/Requirements)
 - [Database for CUS project](https://github.com/cvn-intern-2017/cus/wiki/Database-for-CUS-project)
+- [New Database Design](https://github.com/cvn-intern-2017/cus/wiki/New-Database-Design)
