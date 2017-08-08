@@ -1,24 +1,44 @@
-## **1. Mục đích**
-khi input vào một form và hiển thị kết quả ra tại màn hình đó mà không cần load lại trang.
+## **1. Tổng quan**
+Ajax là kĩ thuật trong Javascript. Giúp chúng ta tạo ra các ứng dụng Web Không đồng bộ (Asynchronous).
+Ngắn gọn là "load dữ liệu không cần load lại trang”, giúp website linh hoạt, nhanh chóng và thân thiện với người dùng hơn.
 ## **2. Demo:**
 3 file php:
-- insert.php : chứa hàm insert đối tượng vào Database.
 - load.php: lấy các đối tượng cần show ra view.
-- index.php: file chứa html quy định cách hiển thị dữ liệu và gọi đến insert.php và load.php.
 
 ```js
-function  showData() {
-  insert();
-  loadmore();
+<?php
+$con=mysqli_connect("localhost","root","","");
+mysqli_select_db($con,"cus");
+
+$no = $_POST['getresult'];
+$select = mysqli_query($con,"select key_url from url");
+while($row = mysqli_fetch_array($select,MYSQLI_ASSOC))
+{
+    echo "<p class='result'>".$row['key_url']."<br>"."</p>";
 }
-function insert() {
-  $.ajax({
-    type: 'post',
-    url: 'insert.php',
-    data: {
-    }
-  });
-}
+?>```
+- index.php: file chứa html quy định cách hiển thị dữ liệu và gọi đến load.php.
+        - phần HTML 
+
+```js
+<body>
+
+<center>
+    <div id="content">
+        <div id="result_para">
+            <input type="text" id="input" placeholder="Input your name">
+            <input type="hidden" id="result_no" value="2">
+            <input type="button" id="load" value="Load More Results">
+        </div>
+    </div>
+</center>
+
+</body>```
+
+        - Phần xử lí ajax đặt trong thẻ <script> </script>
+
+```js
+
 function loadmore(){
   if (loading) {
     return ;
@@ -37,5 +57,4 @@ function loadmore(){
       content.innerHTML = content.innerHTML+response;
     }
   });
-}
-```
+}```
