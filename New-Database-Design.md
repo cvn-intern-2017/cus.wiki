@@ -60,4 +60,5 @@ END
 Xét trung bình mỗi url được rút gọn trung bình khoảng ~100.000 lượt truy cập. Như vậy, theo cách cũ chỉ lưu khoảng 500 URL thì đã đầy record.
 
 ![](http://vnreview.vn/image/15/27/28/1527287.jpg?t=1463543438505)
+
 Ở phương án lưu chuỗi thời gian thì, theo thống kê sử dụng browser từ StatCounter, cứ ~100.000 truy cập thì có 60.000 dùng Chrome. Vậy kiểu dữ liệu MEDIUMTEXT (16.777.215) là hợp lý để lưu chuỗi thời gian ở field `clicked_time`
