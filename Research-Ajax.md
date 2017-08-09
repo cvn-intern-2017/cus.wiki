@@ -50,7 +50,6 @@ Giải thích:
                },
                success: function (response) {
                  // giá trị trả về được load lên thẻ có id result_no
-
                   $('#result_no').html(resonse);
                }
            });
