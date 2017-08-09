@@ -39,19 +39,19 @@ Giải thích:
        {
          // lấy giá trị của thẻ có id "result_no"
            var val = document.getElementById("result_no").value;
+         // Khai báo Object
            $.ajax({
-               type: 'post',
-               url: 'load.php',
-               // thực hiện xử lí ở load.php và giá trị trả về được đưa vào data
+               type: 'post', // phương thức gửi là post
+               url: 'load.php', //gửi ajax đến file result.php
+               // danh sách các thuộc tính gửi đi ở data
                data: {
+              // định dạng key: value; 
                    getresult:val
                },
                success: function (response) {
-                 // giá trị trả về được load lên thẻ có id result_para
+                 // giá trị trả về được load lên thẻ có id result_no
 
-                   var content = document.getElementById("result_para");
-                   content.innerHTML = content.innerHTML+response;
-                   document.getElementById("result_no").value = Number(val)+2;
+                  $('#result_no').html(resonse);
                }
            });
        }
