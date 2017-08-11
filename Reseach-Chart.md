@@ -73,8 +73,47 @@ chart.draw(data, options);
 
 # 3. Trong project, file **analytic.tpl**
 
-* Điều kiện cần là phải có data từ controller gửi qua để vẽ, cho nên đoạn code thực hiện nằm ở chủ yếu file analytic.tpl
-* Thực hiện đóng gói hàm vẽ ở `drawchart.js` có 2 tham số là timeframe và mảng dữ liệu để thống kê
+Điều kiện cần là phải có data từ controller gửi qua để vẽ. Ý tưởng chính là chuyển mảng `$data` qua file .tpl, từ đó **json_encode** mảng đó thành đối tượng json cho việc chuyển qua js được tiện lợi; giảm thiểu được phần code smarty nằm trong script tag
+
+Chuyển biến `$data` về kiểu json bằng lệnh trong smarty
+
+```js
+var dataAllTimeObj = {$data.alltime|@json_encode};
+```
+Lúc bấy giờ biến `dataAllTimeObj` là biến javascript và là đối tượng json, có thể truyển tự do trong js
+
+```js
+sendDataToJs(dataAllTimeObj,'all');
+// và khai báo
+var arrDataAllTime = [['Browser', 'Clicked Time']];
+var arrDataTwoHours = [['Browser', 'Clicked Time']];
+var arrDataDay = [['Browser', 'Clicked Time']];
+var arrDataMonth = [['Browser', 'Clicked Time']];
+var arrDataYear = [['Browser', 'Clicked Time']];
+
+```
+* Param1: biến js, kiểu json Object
+* Param2: cho biết biến nào ứng với timeFrame nào sẽ gắn với dữ liệu mà smarty gửi qua
+
+Hàm `sendDataToJs` sẽ đọc json object và push vào những biến `arr*` được khai báo ở trên, ví dụ:
+
+```js
+function sendDataToJs(objDataTimeFrame,timeFrame){
+  var values = Object.values(objDataTimeFrame);
+  var keys = Object.keys(objDataTimeFrame);
+
+  switch (timeFrame) {
+    case 'all':
+      for (var i = 0; i < values.length; i++) {
+        arrDataAllTime.push([keys[i],values[i]]);
+      }
+      break;
+  }
+}
+```
+
+
+Thực hiện đóng gói hàm vẽ ở `drawchart.js` có 2 tham số là timeframe và mảng dữ liệu để thống kê
 ```js
 function draw(timeFrame,array){
   google.charts.load('current', {
@@ -93,9 +132,6 @@ function draw(timeFrame,array){
         title: '',
         minValue: 0
       },
-      vAxis: {
-        title: '',
-      },
       bar: {
         groupWidth: "70%",
       }
@@ -105,11 +141,3 @@ function draw(timeFrame,array){
   }
 }
 ```
-* Đổ mảng dữ liệu từ smarty sang **javascript**, ví dụ timeFrame là **day** khai báo mảng, phần tử ban đầu là tiêu để 2 phương của biểu đồ cột.
-```js
-var arrDataDay = [['Browser', 'Clicked Time']];
-{foreach from = $data.day key = browser item = num}
-    arrDataDay.push(['{$browser}', {$num}]);
-{/foreach}
-```
-* Sử dụng `foreach` và phương thức `push` để chuyển từng phần tử qua javascript. Phía dưới, chỉ cần gọi hàm vẽ `draw('day',arrDataDay);` biểu đồ sẽ hiển thị như mong đợi
