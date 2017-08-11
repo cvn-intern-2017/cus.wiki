@@ -14,7 +14,8 @@
 - Trong project của ta xảy ra 2 vấn đề về concurrent access, nghĩa là data của cùng 1 hàng của bảng có thể bị select, thay đổi đồng thời bởi nhiều user khác nhau.
 - Để giải quyết vấn đề này, ta có thể sử dụng transaction và cơ chế rollback của database.
 - Cụ thể như sau:
-```
+```php
+<?php
     $transaction->start();
     $transaction->setMode('SERIALIZABLE');
     // Một số tác vụ với database.
@@ -26,7 +27,8 @@
   + Thế nhưng với các xử lý này ta vẫn có thể gặp phải tình trạng deadlock. Deadlock là tình trạng các nguồn tranh chấp tài nguyên với nhau.
     + Ví dụ: Nguồn A1 cần tài nguyên B2 sau đó mới commit giải phóng tài nguyên B1 đang nắm giữ được. Trong khi đó, nguồn A2 đang cần tài nguyên B1 để có thể hoàn thanh công việc và giải phóng B2. Từ đó dẫn đến A1 chờ A2 và A2 phải chờ A1, 2 nguồn chờ nhau dẫn đến lock cả tài nguyên B1,B2 vô thời hạn.
  + Để giải quyết việc này, ta có thể sử dụng rollback và cho mỗi khi xảy ra deadlock thì các nguồn có thể retry thực hiện thao tác lại lần nữa. Ta implement ý tưởng này như sau:
-````
+```php
+<?php
     $retry = 0;
     $notDone = true;
     while($notDone && $retry < 10) {
@@ -46,4 +48,4 @@
     if($retry >= 10){
         throw new PDOException();
     }
-````
+```
