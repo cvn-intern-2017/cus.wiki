@@ -4,19 +4,19 @@
 - Vậy nên để implement cơ chế autoload này, ta sẽ viết 1 hàm __autoload() để có thể tự động include các class cần thiết.
 - Một ví dụ đơn giản:
   - Khi ta khởi tạo 1 đối tượng của class A trong file index.php.
-``$a = new A();``
+`$a = new A();`
   - Mà class đó chưa được include, khai báo trong file index.php. Khi đó hàm __autoload() sẽ được gọi. Giả sử class A được định nghĩa trong file A.php và file này nằm trong thư mục source, ta có hàm __autoload() như sau:
-```` 
+```php
   function __autoload($className){  
       include source/$className.'.php';
   }
-````
+```
 
 
 2. Các thực hiện:
 - Lộc đã tạo 1 hàm __autoload() nằm trong file lib/Utils.php của project.
-```
-function __autoload($className){
+```php
+    function __autoload($className){
         if(preg_match('/(_Model)$/',$className)) {
             $pathFile =  PATH_MODEL . $className . '.php';
         }
