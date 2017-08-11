@@ -24,8 +24,9 @@ User can input link URL in text input Figure 1. Button can be submitted to appea
 * When user click Item 2, the line color changes from gray to green
 * Text in item 1 is hidden when user enter any characters into input form
 * Click on "Shorten URL":
-  * Invalid characters are entered: Display warning:  Alert with text "You must enter the link!!! "
+  * Invalid characters are entered: Display warning. 
   * Valid characters is entered, load page again and Figure 2 is displayed below
+    The history Shorten URL will be stored in the user's browser and display the five most recent results.
 * Click Item 6: user can directly click to access original link
 * Click Item 7: user can access to screen 2 (Chart - Analytics Data)
 
