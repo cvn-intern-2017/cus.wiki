@@ -17,7 +17,8 @@ Trong bảng này, ta sẽ thêm 1 field ID, field này có công dụng như fi
     + created_time: được set mặc định là CURRENT_TIMESTAMP()
 
 ```sql
-BEGIN
+FUNCTION `convert_10_to_62` (`id_num` INT) RETURNS CHAR(6)
+BEGIN 
     DECLARE key_url CHAR(6);
     DECLARE remainder INT;
     DECLARE count_i INT;
